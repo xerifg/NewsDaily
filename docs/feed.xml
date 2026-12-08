@@ -8,6 +8,143 @@
     <ttl>60</ttl>
     <atom:link href="https://xerifg.github.io/NewsDaily/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>AI·自动驾驶·机器人技术日报（2026-12-08）</title>
+      <link>https://xerifg.github.io/NewsDaily/2026-12-08.html</link>
+      <guid isPermaLink="true">https://xerifg.github.io/NewsDaily/2026-12-08.html</guid>
+      <pubDate>Tue, 08 Dec 2026 13:28:00 GMT</pubDate>
+      <description>&lt;h1&gt;AI·自动驾驶·机器人技术日报（2026-12-08）&lt;/h1&gt;
+&lt;blockquote&gt;
+&lt;p&gt;生成时间：2026-12-08 13:28 UTC&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;hr /&gt;
+&lt;h2&gt;&lt;strong&gt;📅 2026-12-08 AI·自动驾驶·机器人技术日报&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;📋 日报内容摘要&lt;/strong&gt;
+1. 阿里千问创作首发上线新一代视频生成模型 HappyWan，支持一次性生成 45 秒视频与 70 个全模态参考，视频生成能力再上台阶。
+2. 自动驾驶商业化提速：小鹏宣布向公众开放 Robotaxi 服务，奥迪 E7X 获上海 L3 路测牌照，韩国启动自动驾驶半挂卡车干线并谋划 Robotaxi 监管。
+3. 机器人产业资本与供应链双热：AMD 收购仿真公司 Robotec.ai，Overland AI 完成 3.6 亿美元 B 轮，国内钛虎发布 Core-1 关节模组主打整机降本。
+4. 今日开源与论文聚焦“本地推理 + 智能体工具链”：magnitude、basalt 等本地推理引擎走红，arXiv 多篇论文围绕 VLA 泛化、世界模型与行为克隆诊断展开。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;🤖 AI 大模型&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;📰 新闻资讯&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/"&gt;Anthropic tells companies to check whether simple code will do before building an AI agent&lt;/a&gt;&lt;/strong&gt;
+Anthropic 基于客户实践发布 AI Agent 生产落地指南，指出原型开发只需数天，但大部分工作量集中在系统接入与权限治理，并建议先评估简单代码是否已足够。
+2. &lt;strong&gt;&lt;a href="https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/"&gt;AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive&lt;/a&gt;&lt;/strong&gt;
+哈佛遗传学家 David Sinclair 团队借助 AI 在数周内筛选 650 亿个虚拟分子寻找抗衰老化合物，称长寿研究正迎来“ChatGPT 时刻”，但实证仍待验证。
+3. &lt;strong&gt;&lt;a href="https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/"&gt;AI systems raise more money and collect more signatures than seasoned pros&lt;/a&gt;&lt;/strong&gt;
+英国 AI 安全研究所综述两年、超 8 万人参与的研究，发现语言模型在说服与募资任务上表现超过世界冠军辩手与职业募款人。
+4. &lt;strong&gt;&lt;a href="https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/"&gt;A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat&lt;/a&gt;&lt;/strong&gt;
+中国评论者 Victor Gao 主张以开源 AI 对抗美国技术主导，并提醒将 AI 控制权交给外国厂商的国家将面临主权与文化的双重风险。
+5. &lt;strong&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"&gt;New York Times sues SpaceX over Grok copyright infringement&lt;/a&gt;&lt;/strong&gt;
+《纽约时报》在旧金山起诉 SpaceX，指控其未经授权使用该报新闻文章训练和运行 AI 聊天机器人 Grok，版权争议进一步升级。
+6. &lt;strong&gt;&lt;a href="https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"&gt;Inco AI wants to speed up AI inference using, you guessed it, AI agents&lt;/a&gt;&lt;/strong&gt;
+成立仅六个月的 Inco 完成 4500 万美元融资，用 AI Agent 优化其他 AI 的推理速度与成本，但其依赖的芯片昂贵且研究成果对外免费开放。
+7. &lt;strong&gt;&lt;a href="https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"&gt;An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing&lt;/a&gt;&lt;/strong&gt;
+前 Anthropic 研究员 Denis Shilov 批评前沿实验室的安全测试流于“安全剧场”，并自建替代方案以推动更实质的模型安全评估。
+8. &lt;strong&gt;&lt;a href="https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/"&gt;Suno wants to label AI music by human effort but won't explain how it measures creativity&lt;/a&gt;&lt;/strong&gt;
+Suno 将在未来数周推出透明度功能，按人类投入程度标注 AI 音乐，但未说明其“创造力”度量方式，引发可解释性争议。
+9. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BWC1aSzNNbGh4eFJxb2ZpRUhQVmtubzZ3dENSMWVON1doM0I2cWZfYVQwZVMzcVBjdm96WXdTMDhaUF9wSHZ1NGJ1aXFYQQ?oc=5"&gt;更换AI工具无需重新积累数据，英伟达等四家公司推动智能体互通&lt;/a&gt;&lt;/strong&gt;
+英伟达等四家公司推动智能体互通标准，目标是让用户更换 AI 工具时无需重新积累数据，降低智能体生态的迁移成本。
+10. &lt;strong&gt;&lt;a href="https://www.leiphone.com/category/industrynews/TlsYHTgEVF5Ag1Cw.html"&gt;剪映官方插件独家上线豆包工作一周，使用次数超1000万&lt;/a&gt;&lt;/strong&gt;
+剪映插件独家上线豆包工作一周使用次数破千万，支持一句话调用剪映完成粗剪、去重、字幕与多轨编辑，并可对话式迭代修改。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;🧠 算法技术方案&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html"&gt;千问创作上线HappyWan，首次生成限时免费&lt;/a&gt;&lt;/strong&gt;
+阿里新一代视频生成大模型 HappyWan 在千问创作首发，号称全球首个可一次性生成 45 秒视频，支持 70 个全模态参考并强化真实世界质感与精准编辑。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;🚗 自动驾驶&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;📰 新闻资讯&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdE1uSzM2UFkzdTlzVDlrQnQ1TF9nazFkRnYyakE3RE42TzdheV9mZUNFZGFmOF83eG1SejJzSXlKX3phT0NHZ1FwY2JzNElXaGdxRF9DVll0dk9LMVY1M3haYXdhcDAtMEluTk1HaWtUQ3JqWnBWOUh6SEJxNkFtYzZpUTNCT1R1SlA5ZksxalBXcEpLVU5rc29IMi1ZNWMwZVlyUjlRZWhLbnpRZ0QxcWQ3MDdmM3NjYUtfZUt5OV9YQURFQ29JclhOYjF6ZnNrRHJNSXZEU25PNHVzTC1lRHlIN0hqYlUxclhNalB1R3JSTGQyVVBLTlFoZTU?oc=5"&gt;Overland AI Raises $360 Million Series B to Rapidly Scale Production of Proven Autonomous Systems&lt;/a&gt;&lt;/strong&gt;
+Overland AI 完成 3.6 亿美元 B 轮融资，用于快速扩大其已获验证的自动驾驶系统量产规模，显示越野/特种无人驾驶赛道资本热度。
+2. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxOMFhvQ0pndlVRSE5sTGdrbzNWOW8wallYUnVQUDRjVVpyUkZ6cnp1S0dzcUFITUYwaXdsdVhSSXZwb1ZQNEhTM1Q0MUtHREtZOGZwS0NRdkVFd1dGRVFWX2pjaHRmUXk5Z29obzJEWVVhYW1EcFhqR1RMTWlzZmpYWXM3Q3U1aGZ3QzJDUjNmb0xmWTU5VTc5bGE5amsyUGlRVG41QjFERkh5WjhDNVlRU0d2ajdsa1Y5cXRVZGVrQQ?oc=5"&gt;Tesla stock slips again: how much further could TSLA fall after SpaceX deal collapse?&lt;/a&gt;&lt;/strong&gt;
+SpaceX 交易告吹后特斯拉股价再度下挫，市场对其自动驾驶与 Robotaxi 估值逻辑的担忧升温。
+3. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMG1rLU1KZmZKN3FNcUc4LWpTM29ZdTczYTAxZ3phSEVaaWNrTDQ5Wlp4UUhUVzMwdzJyVDlNbS1TUUZCUkItUDl4UEdSVWlOMWtxUXAxSzM0UDFWb0Jxbm5iN29lNEhpLThDaDFMUm1LSGEybnJqVUFpUmF0eEEwWXBmd09VR0MtVjRndUZGdzRnN0hPMm1YMjFLWV9jLXJMeVRlLUVIRjFQZDczeTU2OE1fX2pWYVIwUHgybFYzYmhGd3FkaUpqSHJlZmNraHl4R2VDdjQ4WkZoLV9FbDFHd05IMW4wVl9yS1FNOGotTldweDM4S290Z1h4SnJGdw?oc=5"&gt;XPENG Plans to Open Robotaxi Service to the Public, Marking New Step Toward Commercial Operations&lt;/a&gt;&lt;/strong&gt;
+小鹏计划向公众开放 Robotaxi 服务，标志其自动驾驶从测试走向商业化运营的关键一步。
+4. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMioAJBVV95cUxPdE40N0NFeUEtZzN6VHB1Q2xWbklyU3p5aFQzbUk3UGtnZmRfLVhFQ29EZlFkRXdjZ2hNdWEzZXZaRzFSVXA1YzJkU1ZHMkdGY0dUOWFneGpJMUVMTGZrSjJxeTJGaVVFODZnbkF3dEJFMDA0RlpKMjg4eFlHSk04NW03NU5oTDJhSXdVNVhCNEo3TjhzWkI5UjdjOWlpWU9hdVBna3JENElSWE1mbHZzbEVLVXRfZ1p2U0QxblJ2V3hpN2J6TUx4MVFrRXNMWlR4WXdEbjFRZnlKYmRaVUdUaUs4aVVGQjVkdGlxNDN3LThJS0ZObUFzWXB2Z0hFdnVoY3FtVUp1YU8ydXFuYVluT2ZESDJWb0s0LUFFc0pEX2M?oc=5"&gt;Gasgoo Daily: Tesla Shanghai Produces 5 Millionth Vehicle; Audi E7X Secures L3 Road-Test License; Geely Plans Local Assembly in Thailand&lt;/a&gt;&lt;/strong&gt;
+盖世汽车日报：特斯拉上海工厂下线第 500 万辆整车，奥迪 E7X 获 L3 路测牌照，吉利计划在泰国本地组装。
+5. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPVk8wdGk0cnJHQ2JoSzdSbnUwdTF6V2tsSF9BblFYVXdkUEVUaDB3NTNHR1NGcHFHMzRPLVpfWm0yeWFBaGVqMGE4cE9yY1hTU3BIX0NkUHNxdzBpaDJhZXJ5cHNWTkM4YklKc1g3dkU2c0tuQjRhQ0VSd3lRSnZxRWpUb255NjdZT2Y5ZzliR0Q0U1FlWi14aFdn?oc=5"&gt;Singapore Launches Report to Track Autonomous Vehicle Safety&lt;/a&gt;&lt;/strong&gt;
+新加坡发布自动驾驶安全追踪报告机制，以数据化方式持续监测 AV 安全表现，为监管提供依据。
+6. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zVFNUTkwxVTg5d1BKcENYa29LSlQ4SnRncEw5YWtXLWlHcndBNlk3clJNUWVGU3BiMGJuazhVeFNkeWpRUksxeENBd1hNVlBUV3FHREJBVjA?oc=5"&gt;MOLIT to Open Another Call for Autonomous-Driving Demonstration Cities Early Next Year; Discusses Robotaxi Regulation&lt;/a&gt;&lt;/strong&gt;
+韩国国土交通部将于明年初再次征集自动驾驶示范城市，并同步讨论 Robotaxi 相关监管框架。
+7. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TVFJMdEF2dU5FeDRHdEdyRUFBT2xNMzZQb0ZfTXYzbVIwLU1uRzNrX3l2WmRFdFp2WXh1NExIQXdmQmRYWjNvVnY0SlhCRG5kMXZCV0lVWXdZb3pRMkxtS05aMA?oc=5"&gt;Tokyo Metro tests autonomous driving system&lt;/a&gt;&lt;/strong&gt;
+东京地铁开展自动驾驶系统测试，将自动驾驶技术从道路场景延伸至轨道交通运营。
+8. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9zZFFNRWZlUW9aRXZvNWltSmt5dHpVbzNfSHVGZzV1RExwa2hyLVpWVkFzWXRQbkI5ZWs0aUJBa2pHV3ZTQmRvbXAwYnhQUHgzbUtEVUNod2xKR3dRU1pDMlFRbVd0azZ3MVl3NA?oc=5"&gt;Voyah launches 2027 Taishan all-electric SUV featuring Huawei's latest smart driving system&lt;/a&gt;&lt;/strong&gt;
+岚图发布 2027 款泰山纯电 SUV，搭载华为最新智能驾驶系统，体现智驾方案向更多量产车型渗透。
+9. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1ucHczdGRtREhIdDUzWjVCRk4xRklEVVc4aEFPTmJZeFE3TW9OSlVPVVVsLWEzY3hVR3hCR2hyMG5KNjdxUEhveHhYclBoUUYtekhIYnBxZXZuTm9ITm5DQkx4UTlhdjhKWTRIRENLNmNqaTZP?oc=5"&gt;S.Korea to launch autonomous semi-truck route, eyeing $15 bn US export logistics market&lt;/a&gt;&lt;/strong&gt;
+韩国将开通自动驾驶半挂卡车线路，瞄准规模约 150 亿美元的美国出口物流市场。
+10. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxPMW93VVRZajYyLUFMcG9RTjcxeGpNN1UtMG1MM0VsOGxndkw2V1NwekEzV0ZNSHJCS3UtRkRaaExPWl9ULUQwcmtpTC0wWG1tQ1U1ZnIzR2lpSnBNSjFubV9YZHRPT0RwRk5kb2NKS05jb3NuTm1ibjV3LTZQMEpSRHU3dEdlNXFTZlloZENvVnZVMUREdWFTT1lXNWE5NU1mMEh3SlFrYmxsekhwaFNHZXAyeDZyR2xmdVVJbFlJTC03TUhLeEE?oc=5"&gt;AUDI E7X secures L3 autonomous driving road test permit in Shanghai&lt;/a&gt;&lt;/strong&gt;
+奥迪 E7X 在上海获得 L3 级自动驾驶道路测试许可，外资品牌在华高阶智驾测试再进一步。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;🦾 机器人与具身智能&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;📰 新闻资讯&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/"&gt;AMD acquires robotics simulation developer Robotec.ai&lt;/a&gt;&lt;/strong&gt;
+AMD 收购机器人仿真开发商 Robotec.ai，距其以约 82 亿美元收购李飞飞 World Labs 仅三周，显示其加速构建机器人与仿真软件栈。
+2. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPNW1FeW5CdTRWRGVZZHJHMV9sT0wwTEtReHJ6Skpob1NqQndqRGpTV0d6dkpjNURsSFAwSXkwQ3hEYW81MF9tMjdQWTEwUEdkcjViSVd6NW9UZWFtZ1hxcTNBa1FCcUg0MGFPbURhejZzdDRONWcxNkJJZVdKVmZVUEdmbW93aFJnNGYwdk9XSVk4cXdwNlc1NWdoQnpXWVFKZHo5YU95MEFMSlJFNE1mLWhxX250X05vWEE?oc=5"&gt;Robots Are the Latest Casualty in the US-China AI Fight&lt;/a&gt;&lt;/strong&gt;
+彭博报道机器人正成为中美 AI 竞争的新焦点，供应链与技术管制压力向机器人产业蔓延。
+3. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxPamxSdTdOWE1JMERGOHJXUUwwTTZXYWtUVmJFeXJiVkVUNGJydm04a2xiM1A3dHdKaUhhRnY1di1YdHBXM0xfWEsxeVd3dU5QQm1abXJtQ2VTWlFFaWdPRTI5NVVkdWM1c2hKT1p4M1hTdG45Zksta2ZORmFWcEx4eXRMZU1NNGl1VkR5SWVkV1hfR1c4OGxxVW1MZmFncWduY29BZ0FZZjFIbGdUcTJ4Vm95UVpGbGhuWGVfNGVya2xsRGE0dDZBUzNLbmg?oc=5"&gt;Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse&lt;/a&gt;&lt;/strong&gt;
+SpaceX 交易失败后，特斯拉面临向市场证明 Cybercab 与 Optimus 计划可行性的压力。
+4. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNMlVJVmZRSUZvTGhFMk1iekdlbXBTcXNYSThyODR5M2YzbHFiMU9MSFpoUVVXTGdGb1VuZFYyTWd1aGpEUzZGWHRLeVUwc0UzVVZHeDVEYWdLS0RjVHhwUjE4YktGUUprRGhWbFU1R0t3SzJMYTZwU2RLanZQMU5CcjRRZGJHcVdiNm16LVlENk9KeWs3bU9SVTFqSjBsZTRMZW1uYXdoWmNTb3Jxc1lRRGt5UkNhSDl2a0E?oc=5"&gt;Norinco Unveils Da Sheng Humanoid Robot Prototype at Airshow China 2026&lt;/a&gt;&lt;/strong&gt;
+中国兵器工业集团在 2026 珠海航展发布“大圣”人形机器人原型，人形平台向特种与工业场景延伸。
+5. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE1LTHZ0SGNEUGlPZi1LQ045Q3ZTVHJveE1GblN6WEZHcEpTdGZaNmRlaTdZYTNYVUVwbXdzWTNPUHRLOXdiSWhjaQ?oc=5"&gt;China unveils two-meter-tall Honghu II humanoid robot with a 50 kg payload capacity&lt;/a&gt;&lt;/strong&gt;
+中国发布两米高“鸿鹄 II”人形机器人，负载能力达 50 公斤，主打大负载作业能力。
+6. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNTS13VU5IbVNGWkxaQlVIZUlUdmV3TGw5dFNqanVvZGVSMDR3dllWWldNUkR6OXJJOUgyOTIyWXJKRHlhb2hfRUV4elNkMXZPc1puX0dibk92NnQ4SEFGWllubThFdEdna3h3NXRvb0xrbGpqaEN1UjlkWk5rNWI0VDNHZHdCbGlzenpaR19B?oc=5"&gt;China debuts humanoid military robot at Zhuhai air show&lt;/a&gt;&lt;/strong&gt;
+中国在珠海航展首次展示人形军用机器人，引发对人形平台军事化应用的关注。
+7. &lt;strong&gt;&lt;a href="https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html"&gt;马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付&lt;/a&gt;&lt;/strong&gt;
+马斯克称 Optimus 规模化制造难度至少是设计的 10 倍，并预计 2027 年 Q4 才能规模量产，而国内场景原生玩家已用 5 个月完成批量交付。
+8. &lt;strong&gt;&lt;a href="https://robohub.org/iros-2026-robots-read-the-room/"&gt;IROS 2026 – Robots, read the room&lt;/a&gt;&lt;/strong&gt;
+IROS 2026 在匹兹堡召开，会议综述聚焦机器人在真实环境中的感知、交互与场景适应能力。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;🧠 算法技术方案&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html"&gt;钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始&lt;/a&gt;&lt;/strong&gt;
+钛虎发布 Core-1 系列高性能关节模组，指出关节占人形整机成本大头，通过关节降本与量产节奏优化推动整机从样机验证走向真实场景批量落地。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;🔥 开源项目&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://github.com/RinDig/icm-architect"&gt;RinDig/icm-architect&lt;/a&gt;&lt;/strong&gt;
+以文件夹结构作为 Agent 架构的“ICM 工作区”设计技能，可把任意流程、想法或问题结构化，单日涨 1704 star 反映 Agent 工程化组织方式的关注度。
+2. &lt;strong&gt;&lt;a href="https://github.com/magnitudedev/magnitude"&gt;magnitudedev/magnitude&lt;/a&gt;&lt;/strong&gt;
+开源推理引擎，将模型分散到 GPU、内存与 SSD 上运行，兼容 Apple Silicon、NVIDIA、AMD、Intel 甚至纯 CPU，让普通 Mac/PC 也能跑大模型，单日 +1416 star。
+3. &lt;strong&gt;&lt;a href="https://github.com/thesysdev/openui"&gt;thesysdev/openui&lt;/a&gt;&lt;/strong&gt;
+生成式 UI 的开放标准，旨在统一 AI 生成界面的描述与渲染方式，单日 +1182 star 体现生成式前端的热度。
+4. &lt;strong&gt;&lt;a href="https://github.com/BitterSecurity/Decepticon"&gt;BitterSecurity/Decepticon&lt;/a&gt;&lt;/strong&gt;
+面向红队场景的自主黑客 Agent，将渗透测试流程智能化，单日 +713 star。
+5. &lt;strong&gt;&lt;a href="https://github.com/jesdga95/basalt"&gt;jesdga95/basalt&lt;/a&gt;&lt;/strong&gt;
+针对 NVIDIA Blackwell 优化的本地推理引擎，紧贴新硬件做性能调优，单日 +616 star。
+6. &lt;strong&gt;&lt;a href="https://github.com/jackwener/OpenCLI"&gt;jackwener/OpenCLI&lt;/a&gt;&lt;/strong&gt;
+把任意网站变成 CLI 并自动化已登录 Chrome，内置 170+ 站点适配器与通用浏览器原语，服务 Claude Code、Cursor、MCP 等 Agent，单日 +576 star。
+7. &lt;strong&gt;&lt;a href="https://github.com/unslothai/unsloth"&gt;unslothai/unsloth&lt;/a&gt;&lt;/strong&gt;
+本地运行与训练 LLM、扩散模型的 UI，支持 GGUF、MLX 及 Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等新模型，单日 +464 star。
+8. &lt;strong&gt;&lt;a href="https://github.com/ChromeDevTools/chrome-devtools-mcp"&gt;ChromeDevTools/chrome-devtools-mcp&lt;/a&gt;&lt;/strong&gt;
+将 Chrome DevTools 能力通过 MCP 提供给编码 Agent，让 Agent 可直接调试浏览器，单日 +400 star。
+9. &lt;strong&gt;&lt;a href="https://github.com/andrewyng/openworker"&gt;andrewyng/openworker&lt;/a&gt;&lt;/strong&gt;
+吴恩达团队开源的工作型 Agent 项目，单日 +241 star，延续其在 Agent 工作流方向的布局。
+10. &lt;strong&gt;&lt;a href="https://github.com/rohitg00/ai-engineering-from-scratch"&gt;rohitg00/ai-engineering-from-scratch&lt;/a&gt;&lt;/strong&gt;
+从零学习 AI 工程的教程型仓库，强调“学—建—交付”，单日 +219 star 反映工程化学习需求旺盛。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;📄 论文速递&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.08034"&gt;ERIBench：人机场景具身指代交互综合基准（ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios）&lt;/a&gt;&lt;/strong&gt;
+提出面向人机场景具身指代交互的综合基准，系统评估多模态大模型作为机器人“大脑”时的指代理解能力。
+2. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.08042"&gt;超越成功率：机器人操作行为克隆策略的阶段条件诊断（Beyond Success Rate: Phase-Conditioned Diagnosis of Behavior Cloning Policies for Robotic Manipulation）&lt;/a&gt;&lt;/strong&gt;
+指出单一成功率无法解释行为克隆策略失败的位置与原因，提出按任务阶段条件化的诊断方法定位失败模式。
+3. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.08044"&gt;OrchardWorld-Sim：面向数字果园机器人苹果采摘的物理落地动作条件世界模型（OrchardWorld-Sim: Physics-Grounded Action-Conditioned World Models for Robotic Apple Harvesting in Digital Orchards）&lt;/a&gt;&lt;/strong&gt;
+构建物理落地的动作条件世界模型，建模采摘中的脱离不确定性、枝条柔顺运动与叶片遮挡，用于机器人苹果采摘仿真。
+4. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.08045"&gt;换个说法就不甜了：改写如何诱发具身 AI 失败（A Rose by Any Other Name Is Not as Sweet: How Rephrasings Induce Failures in Embodied AI）&lt;/a&gt;&lt;/strong&gt;
+研究语义等价但措辞不同的指令改写如何导致具身 AI 任务失败，揭示其对语言表层变化的脆弱性。
+5. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.08046"&gt;机器人行为态势感知的符号表示比较（Comparing Symbolic Representations for Situation Awareness of Robot Behavior）&lt;/a&gt;&lt;/strong&gt;
+对比有限状态机、决策树、时序逻辑与计划等符号表示在向非开发者解释机器人行为时的效果差异。
+6. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.08048"&gt;用 Kneed Walker 模型学习虚拟被动动态行走以引导策略（Learning Virtual Passive Dynamic Walking Using the Kneed Walker Model for Guiding Policies）&lt;/a&gt;&lt;/strong&gt;
+借助 Kneed Walker 模型学习虚拟被动动态行走，为双足机器人行走策略提供符合自然动力学的引导信号。
+7. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.08049"&gt;第一视角 SLAM 采集设备的规格选择：回放研究（Specification Choices for Egocentric SLAM Capture Devices: A Replay Study）&lt;/a&gt;&lt;/strong&gt;
+通过回放实验分析头戴第一视角设备的相机等规格对视觉惯性里程计精度的影响，为采集设备选型提供依据。
+8. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.08058"&gt;Ukemi-SafeFall：受受身启发的伤害感知跌倒与恢复（Ukemi-SafeFall: An Ukemi-inspired Injury-Aware Falling and Recovery）&lt;/a&gt;&lt;/strong&gt;
+借鉴柔道“受身”理念，将跌倒视为可规划过程，提出伤害感知的跌倒与恢复控制，缓解人形机器人失衡后的安全问题。
+9. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.08215"&gt;从少量示范到整张桌面：面向 VLA 策略空间泛化的主动噪声图（From a Few Demos to the Whole Table: Active Noise Maps for Spatial Generalization of VLA Policies）&lt;/a&gt;&lt;/strong&gt;
+针对 VLA 策略对物体位置变化敏感的问题，提出主动噪声图方法，用少量示范实现桌面范围内的空间泛化。
+10. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.08280"&gt;反事实指令：可因果操控与可解释的扩散与强化学习策略（Command by Counterfactual: Causally Steerable and Explainable Diffusion and Reinforcement Learning Policies）&lt;/a&gt;&lt;/strong&gt;
+提出反事实指令机制，让用户能追问“如果当初选择不同会怎样”，并据此因果性地引导与解释机器人策略。
+11. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.08282"&gt;现成机器人策略能否指导相机布置？（Can an Off-the-Shelf Robot Policy Guide Camera Placement?）&lt;/a&gt;&lt;/strong&gt;
+探索利用现成机器人策略反向指导相机布置，改变传统先定相机再采数据的模仿学习流程。
+12. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.08301"&gt;记忆增强潜世界模型下的动作高效规划（Action-Efficient Planning with Memory-Augmented Latent World Models）&lt;/a&gt;&lt;/strong&gt;
+利用记忆增强的潜世界模型，让机器人在部署时借助预测误差适应动力学变化，以更少动作完成规划。
+13. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.08389"&gt;BeyondContact：面向人形与新物体的功能感知人-物交互重定向（BeyondContact: Function-Aware Retargeting of Human-Object Interactions to Humanoids and New Objects）&lt;/a&gt;&lt;/strong&gt;
+以动作捕捉的人-物交互为可扩展数据源，提出功能感知重定向方法，将交互迁移到人形机器人与新物体上。
+14. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.08422"&gt;孪生体知道像素不知道的事：视频生成器作为物理落地的机器人世界模型（A Twin Knows What Pixels Don't: Video Generators as Physically Grounded Robot World Models）&lt;/a&gt;&lt;/strong&gt;
+指出像素重建难以刻画操作中的物理接触，提出以“孪生”物理表征增强视频生成器作为机器人世界模型的物理落地性。
+15. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.08445"&gt;GrowMoE：面向 VLA 策略终身强化学习的增长式专家混合（GrowMoE: A Growing Mixture of Experts for Lifelong Reinforcement Learning of Vision-Language-Action Policies）&lt;/a&gt;&lt;/strong&gt;
+针对固定容量网络在终身学习中饱和、学新忘旧的问题，提出可增长的专家混合结构，支撑 VLA 策略的持续强化学习。&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>AI·自动驾驶·机器人技术日报（2026-12-07）</title>
       <link>https://xerifg.github.io/NewsDaily/2026-12-07.html</link>
       <guid isPermaLink="true">https://xerifg.github.io/NewsDaily/2026-12-07.html</guid>
@@ -7989,290 +8126,6 @@ Agility Robotics进入纳斯达克综合指数，但市场对其估值合理性�
 &lt;/li&gt;
 &lt;/ol&gt;</description>
     </item>
-    <item>
-      <title>AI·自动驾驶·机器人技术日报（2026-11-07）</title>
-      <link>https://xerifg.github.io/NewsDaily/2026-11-07.html</link>
-      <guid isPermaLink="true">https://xerifg.github.io/NewsDaily/2026-11-07.html</guid>
-      <pubDate>Sat, 07 Nov 2026 08:59:00 GMT</pubDate>
-      <description>&lt;h1&gt;AI·自动驾驶·机器人技术日报（2026-11-07）&lt;/h1&gt;
-&lt;blockquote&gt;
-&lt;p&gt;生成时间：2026-11-07 08:59 UTC&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;📅 2026-11-07 AI·自动驾驶·机器人技术日报&lt;/strong&gt;&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;📋 日报内容摘要&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;OpenAI 新一轮融资再募 110 亿美元、估值达 1.25 万亿美元，Anthropic 逼近 IPO，头部大模型资本格局继续固化。&lt;/li&gt;
-&lt;li&gt;智能体工程化成为当日主线：OpenCSG 发布 Agentic-27B、Ripple-65B 以 Apache 2.0 开源并主打 Agentic Coding，同时 AGENTS.MD 被曝存在新型攻击面。&lt;/li&gt;
-&lt;li&gt;自动驾驶进入"Robotaxi 换轨"阶段：特斯拉停产 Cybertruck 转产 Cybercab，Fort Worth 上线 Robotaxi，Waymo 继续辛辛那提测绘，Kodiak 交付首批无人重卡。&lt;/li&gt;
-&lt;li&gt;具身智能侧 Agility 登陆华尔街、宇树推出限量机器狗、NearLink 发布具身智能连接蓝皮书；论文端 SLA、VFlash 等空间-语言-动作与视觉规划工作值得关注。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;&lt;strong&gt;🤖 AI 大模型&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;今日大模型板块以资本与智能体基础设施为主，模型侧出现新的开源 Agent 专用权重。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;📰 新闻资讯&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation"&gt;OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO&lt;/a&gt;&lt;/strong&gt;
-OpenAI 在新一轮融资中再募约 110 亿美元，估值升至 1.25 万亿美元，同时 Anthropic 正接近 IPO，头部厂商资本化进程明显加速。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"&gt;OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation&lt;/a&gt;&lt;/strong&gt;
-该轮融资尚未正式关闭，预计未来数周完成，进一步印证一级市场对通用大模型龙头的持续加注。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://pandaily.com/huawei-harmonyos-pc-standalone-assistant-work-office-agent-release"&gt;Huawei Releases Standalone HarmonyOS PC Assistant With Office Task Automation&lt;/a&gt;&lt;/strong&gt;
-华为推出独立版 HarmonyOS PC 助手，支持云端或本地执行、手机任务派发与 AI 点数会员计费，办公智能体正式产品化。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.qbitai.com/2026/11/508264.html"&gt;抢跑DeepSeek！硅谷华人把下一代Agent Harness造出来了！？&lt;/a&gt;&lt;/strong&gt;
-硅谷华人团队发布新一代 Agent Harness，针对单 Session 限制提出改进方案，与另一家 Agent 厂商思路不谋而合。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.qbitai.com/2026/11/508244.html"&gt;AGENTS.MD，危险危险危险！！！&lt;/a&gt;&lt;/strong&gt;
-报道指出 AGENTS.MD 类配置文件正被用作新型攻击载体，可视为面向编码智能体的"电脑病毒"，提示 Agent 供应链安全风险。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/"&gt;Crusoe sells troubled Wyoming data center project to Google&lt;/a&gt;&lt;/strong&gt;
-Crusoe 将陷入困境的怀俄明数据中心项目出售给谷歌，反映超大规模 AI 数据中心开发的高难度与高资本压力。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/902546/data-centers-ai-energy-power-grids-controversy"&gt;All the latest updates on AI data centers&lt;/a&gt;&lt;/strong&gt;
-The Verge 持续追踪 AI 数据中心扩张引发的能源、电网与社区争议，算力基建的社会成本正成为长期议题。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.theverge.com/tech/1029338/nvidia-ceo-jensen-huang-china-spy"&gt;China reportedly recruited AI exec to spy on Jensen Huang&lt;/a&gt;&lt;/strong&gt;
-据《纽约时报》报道，相关情报机构招募 Megaspeed 高管接近英伟达 CEO 黄仁勋，AI 芯片领域的地缘博弈进一步升温。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://the-decoder.com/ripple-65b-preview-delivers-strong-agentic-coding-results-as-a-fully-apache-2-0-open-us-model/"&gt;Ripple-65B Preview delivers strong agentic coding results as a fully Apache 2.0 open US model&lt;/a&gt;&lt;/strong&gt;
-Ricursive Intelligence 发布 650 亿参数开源权重模型 Ripple-65B Preview，称在 TerminalBench 上取得美国开源模型最高分，采用完全 Apache 2.0 许可。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;&lt;strong&gt;🧠 算法技术方案&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://pandaily.com/opencsg-agentic-27b-tool-workflows-single-gpu-commercial-license"&gt;OpenCSG Releases Agentic-27B for Tool Workflows, With Commercial Use Requiring Permission&lt;/a&gt;&lt;/strong&gt;
-OpenCSG 的 27B 智能体模型聚焦工具选择与失败恢复，给出单卡 A800 测试结果，但商用需另行授权，适合作为工具调用链路的可控基座评估。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;&lt;strong&gt;🚗 自动驾驶&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Robotaxi 商业化与产能切换是今日主线，同时无人重卡、港口物流等封闭/半封闭场景持续落地。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;📰 新闻资讯&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.thedrive.com/news/the-tesla-cybertruck-will-die-next-year-so-the-cybercab-can-live-tds"&gt;The Tesla Cybertruck Will Die Next Year So the Cybercab Can Live: TDS&lt;/a&gt;&lt;/strong&gt;
-马斯克称 Cybertruck 将于明年停产，产线转向扩大 Robotaxi 产能，标志特斯拉战略重心从电动皮卡彻底转向自动驾驶出行。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.thedrive.com/news/the-tesla-cybertruck-is-dead"&gt;The Tesla Cybertruck Is Dead&lt;/a&gt;&lt;/strong&gt;
-报道认为 Cybertruck 的失败使公司未来押注机器人与自动驾驶出租车，产品路线与资本叙事同步重构。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://cleantechnica.com/2026/11/06/tesla-cybertruck-production-halted-elon-musk-2026-elections/"&gt;Alas, Poor Cybertruck, We Hardly Knew Thee&lt;/a&gt;&lt;/strong&gt;
-CleanTechnica 从产业与政治双重视角评述 Cybertruck 停产，认为这是马斯克一次代价高昂的战略误判。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5wUHMzT3JDWkhiWFRyVDZYNHU5TnNPelg4TURxeHM5ejhiLW1DX1NVSy1PNUMtWUl5UHg5U0RRWC1nMUY2NExsZE9DVVVYT21mX05aenh5d0d6TTNGWGdRWFNMdXUtY1FxekUzZlRwSTJoSm5HUHlqVS14UzdKZ9IBfkFVX3lxTE5tQk9OMXpFRFpOZVlLcFVKYjJ5TnZoRnVUZ1NIa2xPb0dxMmNWU0hsSUpMZkFnVDFCaDBnbndEMmZBalhKamxlMjdlck13cXEzU1lReTNXRThJVEtXRUluMU9KU3JlZTNxajdDd3JFeUZ6NVZzTTBUdEM0Y05PZw?oc=5"&gt;You can now catch a Tesla Robotaxi in Fort Worth. What to know - Fort Worth Star-Telegram&lt;/a&gt;&lt;/strong&gt;
-特斯拉 Robotaxi 服务扩展至得州 Fort Worth，运营城市继续增加，服务半径从奥斯汀向外扩散。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNYXpFd0pkOE8zQ0VEbmY1emVsNDRJMEEwd2J4ampQNjR2WGZ6dDlVelNjYmM0Q0dQMHJxOTQ5d0hlTkMzaE5qNUJWNlFhZ3FqZlU1OWs0QV9odGdfX19DZFBhNEJLWGU4YmlBVFVpTTJYNk9uZGplTlBzbGxxMWpDdWlWYWo1WnZFWXNBUk9idDhkUEUxMzF4Yk90Zw?oc=5"&gt;Waymo continues mapping Cincinnati streets ahead of possible self-driving car testing&lt;/a&gt;&lt;/strong&gt;
-Waymo 持续在辛辛那提进行高精地图采集，为潜在测试做准备，体现其"先测绘后运营"的稳健扩张节奏。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPaEVFaUVkcmt0OXh0V04yS3pYeW9ZVXg2aUxTV0g3TzhoQUZPTVQ5WmFSUlVFR0ctMkdoc0dlcXpyTXdTdVJoTjBhRmxrVE9pdzUzVkN6WGE5b2RMSVhBblhBU3lHcjZvY3lVVmZPWExpbWRESTZ1c1dTZlVOSEczRzdVX3dIMmV2ZkcwSzZ3QQ?oc=5"&gt;Uber CEO Dara Khosrowshahi Ramps Up Robotaxi Deals as Freight Revenue Jumps&lt;/a&gt;&lt;/strong&gt;
-Uber 在货运收入增长背景下加速签署 Robotaxi 合作，继续以聚合平台身份绑定多家自动驾驶供给方。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWVQaVl2ZkVXR0d6SVZuZXdfc0lZWktHc05WRnBqTTZMc1lDc3VtaHJBaEUtN2xjVGxmX0xXWjI1YmFVMFl5SC1sWGFGbk9NZU5SdlFkVy1WWGk3T2RlYTBfYzRCVHVrdG5rTHBCbHVRTzgzVmxzRnRCUWFtSm00czdoRDJaY2hacENKNXBoenhnU0FxOU9R?oc=5"&gt;Tesla Aims for 2027 Autonomous Vehicle Testing in Australia&lt;/a&gt;&lt;/strong&gt;
-特斯拉计划 2027 年在澳大利亚开展自动驾驶测试，FSD 的海外监管落地进入实质推进阶段。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.autonomousvehicleinternational.com/videos/kodiak-delivers-first-autonomous-western-star-49x-trucks-to-atlas-energy.html"&gt;Kodiak delivers first autonomous Western Star 49X trucks to Atlas Energy&lt;/a&gt;&lt;/strong&gt;
-Kodiak AI 向 Atlas Energy Solutions 交付首批两辆搭载 Kodiak Driver 的 Western Star 49X 无人重卡，干线/矿区无人货运进入交付验证期。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.autonomousvehicleinternational.com/news/off-highway/dp-world-to-trial-autonomous-port-logistics-at-jebel-ali-through-shifft-partnership.html"&gt;DP World to trial autonomous port logistics at Jebel Ali through SHIFFT partnership&lt;/a&gt;&lt;/strong&gt;
-迪拜未来基金会宣布 DP World 成为其自动驾驶物流合资公司 SHIFFT 的首个战略伙伴，将在杰贝阿里港试点无人港内物流。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxNT3pPQkdLWVpaczNyQVVJNUkzN2UxV0xQUHZqMWFSbDZZdHRIcDE5WU5GU0o4TlFxRUd2VzloOWN2TUZSNTU1S1pXUFpWbjJXMmJfU3hQR21qZm5obEpSVjFMTWtPbjJWQjV1S1NMWWg5TERfZ1BfWFZRM3JBRFVUS2tMdnlRbVVSSThkVGVPSzhNZFFUZGhtbXo5THlWXzZvS29xZWpHM0NhSUNzNEwtZGwtYXVYaGFIZkk2NGVDamp1elpYMkZQeWF4Zkdqdw?oc=5"&gt;Self-driving tech firm joins venture to develop and deploy autonomous logistics in Dubai&lt;/a&gt;&lt;/strong&gt;
-又一家自动驾驶公司加入迪拜无人物流合资项目，中东正成为无人配送与物流的集中试验场。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQY1pPT1IxNmpkQVl6SEU3UXRKZFZDWXFrU3BzdlkwZm9keGk3aVo1ek9kQk1YdGJUTWNXQkxWRG14ZGhUczktaXpDQ3NjUkNtNmNleTJYX213b0pxT21wMGx3bFBRR0Y5M3otV0pvdDZVdW9oc3pNeGpRYkVLcXpESWVQRk92WEsxVFRvQ3Z1Mk15U0F5OUl1VzE3em5qcG1sUDJ6UDlhcFJ4S2pseEZsMlhNeTZra1hOaVRiZGdB?oc=5"&gt;Grab autonomous vehicle appears to nearly hit schoolgirl at Punggol junction&lt;/a&gt;&lt;/strong&gt;
-新加坡榜鹅路口一辆 Grab 自动驾驶车辆疑似险些撞到女学生，凸显城市复杂路口弱势交通参与者保护仍是长尾难点。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNN3h3N285eFJvcWEweWZaMXhZckxqQkNJSlBLdGYxcmZ3UlJFZk9Wb0stNlFXek1sVTBVVFZMeTY2YkZuMzRIYWNsdVh3QXpDSWhMaE0tY3hmOEJmYnlWUXZnZWNIWmZlZHFPYzU4X2g3SXFILWp2Ym5WU3l4Z2p2YW5aTjhEa3ZkTnB4WE83VDBWQlI2MU93TkI4TEVibWtXbHI1NW8yZw?oc=5"&gt;From Connectivity to Continuity: Cisco URWB for Autonomous Work Vehicles&lt;/a&gt;&lt;/strong&gt;
-思科介绍 URWB 无线方案在自主作业车辆上的连续性保障能力，指向工业无人车的通信可靠性工程问题。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQRkhVUS1nQW9wTldIcnlyMVVSVHc5NXVoY2NvZ3NRQ2hSYVV3QnEwMkdLcklvd0JxTlFILVV5bXdwcTYwaFhwcjJEN1VLNVM3VlNreEU3bzBKWHdlTTJKR211dW1sNS1yOF9ORWdYYTAxcTBBTU5tdkhDTFBfYUJGRUV5ZENidUlqNFJxM3M0YzhhQ0E?oc=5"&gt;Maruti Suzuki to Set Up 12 Automated Driving Test Tracks in Telangana Across Six Locations&lt;/a&gt;&lt;/strong&gt;
-马鲁蒂铃木将在特伦甘纳邦六地建设 12 条自动化驾驶考试跑道，反映印度在驾驶培训与测试基础设施上的投入。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcEJMd1pUa3ByQ0dmVEh5ZFdXQXBYODIyOFA2U0pOaFVPSGYxMEZnVGJSNVpBaXQyYTVTVlk4Ukd2NTZIN2NYM0lYYVY3MG9GbGRHYUxFY0RxX0pzWDBRNTNITTBleVRpWFpQMGJSc3Bkb1Q5ZG1CQW9ad2N4WmVWbnQ2RWdOS25ZYjRiR293NXJ6TDRLZjFGcXNVUm9Eb1Q0MDV3VHZHdVA4SlRKZzdtVU9tY2lKT2xN?oc=5"&gt;Data Spaces Offer Scalable Architectures for Collaborative Autonomous Vehicle AI Development&lt;/a&gt;&lt;/strong&gt;
-文章讨论以数据空间（Data Spaces）支撑跨机构协同的自动驾驶 AI 开发，为数据孤岛下的联合训练提供可扩展架构思路。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;&lt;strong&gt;🧠 算法技术方案&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.leiphone.com/category/industrynews/X7HwwQTEXJhiVVzK.html"&gt;百图生科与11家伙伴战略合作，AI生物计算覆盖医药研发及农业育种&lt;/a&gt;&lt;/strong&gt;
-百图生科在第三届峰会宣布与高校、科企及投资机构合作，推进"乳腺癌虚拟细胞大模型"与"AI 中医药联合实验室"等项目，展示大模型在生命科学领域的跨域迁移路径。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;&lt;strong&gt;🦾 机器人与具身智能&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;具身智能板块资本化与硬件迭代并行，连接标准与标识编码等基础设施议题开始浮现。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;📰 新闻资讯&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxOM25EdGExMTBmRFZmLVpzcWlod2hwQnV0am5nZ3U1NG94YW4tcFo0blVPZ3FwZmN5NDNudnF2Z1RWdExIeFRiV29VZVhOYTMwWEFUWXpIbWpsQ1IwejVBTWxKdlpIcUU5SmR5LUFsSk5NbUhNa05wQW04ZDNhdThydHVfNldGNHc1ZVZyV1FYU012UVl3NEVNdE1DYmNpNjd6b0ZVZUxQNlhZQ1VKazZmMDNYWUpXb00tUGc?oc=5"&gt;Humanoid developer Agility debuts on Wall Street as it 'doubles down' on Pittsburgh - Pittsburgh Post-Gazette&lt;/a&gt;&lt;/strong&gt;
-人形机器人公司 Agility 登陆华尔街并宣布加码匹兹堡，人形机器人赛道出现首个公开市场标的。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.therobotreport.com/boston-dynamics-built-stretch-gen-2-for-reliable-consistent-performance/"&gt;Boston Dynamics built Stretch Gen 2 for reliable, consistent performance&lt;/a&gt;&lt;/strong&gt;
-波士顿动力物流机器人 Stretch Gen 2 历时两年半打磨，重点从能力展示转向可靠性与一致性，反映仓储机器人进入工程化竞争阶段。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://pandaily.com/deep-robotics-x50-heavy-duty-quadruped-50kg-payload-inspection-firefighting"&gt;DEEP Robotics Launches X50 Quadruped With a Claimed 50-Kilogram Working Payload&lt;/a&gt;&lt;/strong&gt;
-云深处发布 X50 四足机器人，称可在 3 m/s 速度下负重 50 kg 续航超两公里，面向工业巡检、物资运输与应急救援。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://pandaily.com/unitree-star-plus-legend-uni-doggie-collectible-robot-dog"&gt;Unitree and Star Plus Legend Launch Limited-Edition UNI-DOGGIE Robot at 43,900 Yuan&lt;/a&gt;&lt;/strong&gt;
-宇树与巨星传奇推出限量 2000 台的 UNI-DOGGIE 机器狗，定价 43900 元并在进博会首发，探索消费级/收藏级四足产品形态。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://pandaily.com/agibot-lingxi-x2-refresh-humanoid-service-retail-guided-tours"&gt;AgiBot Refreshes Lingxi X2 for Guided Tours, Retail and Entertainment&lt;/a&gt;&lt;/strong&gt;
-智元更新灵犀 X2，关节配置可选、支持灵巧手，导航与续航随配置变化，主攻导览、零售与文娱服务场景。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://pandaily.com/nearlink-alliance-embodied-ai-short-range-connectivity-blue-book"&gt;NearLink Alliance Publishes Embodied AI Connectivity Blue Book With 30-Plus Contributors&lt;/a&gt;&lt;/strong&gt;
-星闪联盟发布具身智能连接蓝皮书，30 余家单位参与定义机器人内部、多机协同与端边云协同的连接需求。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ0dndVZJSkNKeTdsR1BobmE0aFZhblNGZjF1MXYzRzBsWU9jdWRhcnFfVkVFZzljR3BoSFVzZ3hfRG9VN194SGZNcGMwV1VJQUhQSWFwZlZmZmFGTlNSSkUySkYxb3gyVkx5N3U4VU1rVnRRMlBNYkhicTdfUnB3b3Q3a18zcHdYZWRzamg2d3VJUWNNUUF5TExtMzNxN1pacFdfSFF0QQ?oc=5"&gt;China Seeks Comment on Robot Identification Codes Covering All Robot Categories&lt;/a&gt;&lt;/strong&gt;
-相关部门就覆盖全部机器人类别的机器人标识编码公开征求意见，为机器人身份管理与规模化监管铺路。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ1MzTHZreE04MEJ0Yk91akdlcFlUb2RFZnhBTHlEdnc1QUtiUGdaOW93ZlNKeXdxYkI1Rmw3WVh4Q0Z1RGhRb3piNVEtbWVVN2Z0bzFzRnp4czY2RmNNenZ5SmR6NXplbXdSNFBEQUlkNHFMOUllNElrSW1OVmFFTlplRlpWY3NoWkpNcmoxQng?oc=5"&gt;Hyundai’s Atlas Robot to Run on 70 Samsung SDI Battery Cells&lt;/a&gt;&lt;/strong&gt;
-现代 Atlas 人形机器人将采用 70 节三星 SDI 电芯供电，人形机器人动力电池方案与供应链关系进一步明确。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1JPaGVQaXREaFNaNmlQM3FQODVmazBEcERLTFpGSG5XaVlIYzBpSUdJZVBjWFRCZlJKNEtqbDJqZ3pKR2dNYkRfd25PTWFDelEzN3A0Umo3Nlc0TWVaQ3ZSUzctWmw3WEJnU01kVkF0N1MxWFBDaTBtYjltTEdmcU1DMmdGaEMyVkdhZzNfMElFTTI3VFJYcWxrQVNadFI2QzA3VmN3NF82bGM?oc=5"&gt;Dubai opens UAE’s first humanoid robot showroom — The National&lt;/a&gt;&lt;/strong&gt;
-迪拜开设阿联酋首个人形机器人展厅，中东市场成为人形机器人品牌展示与商业试水的前沿。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMioAJBVV95cUxOcEJZR2VGWU9WY1NMQ0ZGWUEwbUJTSDNSZ1VLZzFGNFZPMEw0RS1ENFk0eU4zQWR6cXRqejFCbXl0eTlicTZrbmYxZkFtMXJBMUZMeXVhQmc1bG1ReXkzMUhYWFNQQzJJajB3YTJnTzdtenBGS3lQemlyX2xiMzZtRlJHd3lYUFZPWjJEd18yajNPX0tPbG5pUTlKTFFFNXAxZkFyMHFSbFQwZWtRNGJkTEJKb0tYSmZQeTdqVURBQ2hBNVVPZU8yd0ZGeldrV0RmdFhScUNhd29fYkptaDB3ZjNqZTZIR0c0dEtqcTM3bkVSSi1DVGtBSjh1cVY0N2E5cVhLQk8wOVg2M0xZY182emxKVVRmbW5heXpSUWM0bjA?oc=5"&gt;Home Companion Robot Mobo to Debut Globally and Open Pre-orders as AiMOGA Showcases Its Robot Family at the 2026 OMODA &amp;amp; JAECOO International User Summit&lt;/a&gt;&lt;/strong&gt;
-家庭陪伴机器人 Mobo 全球首发并开启预售，AiMOGA 借车企用户峰会展示机器人产品矩阵，家用场景成为新入口。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.therobotreport.com/how-point-one-turned-gps-accuracy-into-robotics-platform/"&gt;How Point One turned GPS accuracy into a robotics platform&lt;/a&gt;&lt;/strong&gt;
-Point One 将高精度定位能力平台化，支撑机器人在真实环境中的导航、协同与规模化部署，定位基础设施价值凸显。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxPa0tjczBNeFFZeVpSVzN2YWJyRmc2TEM0a0dBSUtuaXk3bkNtX1IxZ0VERnBuZ3ZLeEs4RWVFVmtWcnQxZTNPTkQ1RUV5ekFXNVFMN1E4LU1Qa2o4ZGRvc0pyWlM4ZlM5YVVsRlkyaXNBa3R1T1Ywa09yMGNRSTBkOTFydmNkYXpubmc5b2l3?oc=5"&gt;SpaceX targets 2027 launch for orbital supercomputers with NVIDIA&lt;/a&gt;&lt;/strong&gt;
-SpaceX 计划 2027 年联合英伟达发射轨道超级计算机，为未来空间算力与在轨机器人智能提供基础设施想象空间。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxPLW9QUXo1Zktyc2dQVzZmUlo0aUxnUTJiRWpsSm1fMkptWkJpdXVjNkk3U3VTMnRXQ2RrOGtJSmY4RlF5TWRvRVBjTDE4TTUzQk1iTXBBUEpsVGx0bk90LVNVazJhcExwYXJmMmtES0x6RktDeHRmOTRuWkxPVHlfWnYtQUc5UHBZazVic2hVYnhKUQ?oc=5"&gt;Can Claude dream now? Anthropic explores human-like machine memory&lt;/a&gt;&lt;/strong&gt;
-Anthropic 探索类人机器记忆机制，若与具身智能体结合，有望改善长程任务中的经验积累与遗忘问题。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxQWnVveFRxbVA4NmFRMThhVUVTUGMtaXJ1d1Y0SVo3cXBKVUVlN3RKcENMaWRBVlN4eXd1NnJPUFR4WGtDWnJDczZBNVp1cEdvMzdHdzFnSjZWa0YtaGtPanNES216RGQ4NC1LZnZZeEhpbXVXVlhaRVhDX0pSU2ktakFVSVNtYVlBZzdVZHg5MzJEZ3VOZjhUYzluVUU1ejNtN18zaXdtSm9JekhGeTdWUkdNa0RCR0JiaWtScVpsWlNLOEFw?oc=5"&gt;Key facts: Innodata Raises 2026 Outlook; Pilots AI Safety, Robotics&lt;/a&gt;&lt;/strong&gt;
-Innodata 上调 2026 年业绩指引并试点 AI 安全与机器人业务，数据服务商正向具身智能数据与评测延伸。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;&lt;strong&gt;🧠 算法技术方案&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE9VamZXVWdpZ1ZLZFRoQTRUOWhuOUdSN3U0SkZ1MTRSLVc5NmdKMlEyZzNxblcyajR6VFllQ1dOQWFUeldUVklrRElUanBBaUhRN0U4QWw4NEpxRHVmaXE2X2c0eHlFQ3QzeUl4NnlKNTFMcmp4d1RVaFR1cUU?oc=5"&gt;Real fish or robot fish? Can you tell?&lt;/a&gt;&lt;/strong&gt;
-仿生机器鱼在形态与游动拟真度上已接近真实鱼类，展示仿生结构设计与水下驱动控制的进展。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE9rOG1QaWhCY1dadnJjQ3pKWTY4THdLNEdqZ3IzaGsyMUNybTNYWVNYQl96N0p6WkhiNkJJbTBPTWtiYXZJV2VlU0UzSXNpUFNLU2UtWWQ4ZmhLeXNVLW5qeEktRG1NSVBENVpmZXFlNFRtQzBUbEFreWpBUXI?oc=5"&gt;Humanoid robot shows off Tai Chi moves in Beijing&lt;/a&gt;&lt;/strong&gt;
-人形机器人在北京演示太极动作，体现全身协调控制与柔顺运动生成能力，是动态平衡与轨迹规划的综合展示。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;&lt;strong&gt;🔥 开源项目&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;今日 GitHub Trending 由"Agent Skills"生态主导，前三名均为智能体技能/语义推理相关仓库，涨幅显著。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/cloudflare/security-audit-skill"&gt;cloudflare/security-audit-skill&lt;/a&gt;&lt;/strong&gt;
-面向编码智能体的多阶段安全审计技能，产出可独立验证、机器可读的审计结论；单日 +2548 stars，契合当日 AGENTS.MD 安全风险话题。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/mattpocock/skills"&gt;mattpocock/skills&lt;/a&gt;&lt;/strong&gt;
-作者从个人 .agents 目录整理出的"给真正工程师用的技能集"，单日 +2070 stars，反映开发者对可复用 Agent 技能的强烈需求。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/NVIDIA/auto-ontology"&gt;NVIDIA/auto-ontology&lt;/a&gt;&lt;/strong&gt;
-用于在数据之上构建语义图推理层的 Python 框架，支持确定性查询生成与更可解释的 LLM 上下文检索；单日 +2015 stars。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/google/skills"&gt;google/skills&lt;/a&gt;&lt;/strong&gt;
-谷歌官方为自家产品与技术提供的 Agent Skills 集合，单日 +534 stars，标志大厂开始标准化智能体技能接口。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/lz4/lz4"&gt;lz4/lz4&lt;/a&gt;&lt;/strong&gt;
-极快压缩算法实现，单日 +315 stars，在数据密集型 AI 流水线中仍是高频基础依赖。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/zed-industries/zed"&gt;zed-industries/zed&lt;/a&gt;&lt;/strong&gt;
-由 Atom 与 Tree-sitter 作者打造的高性能多人协作代码编辑器，单日 +306 stars，持续受益于 AI 编码工作流普及。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/microsoft/vscode"&gt;microsoft/vscode&lt;/a&gt;&lt;/strong&gt;
-Visual Studio Code 主仓库，单日 +301 stars，作为智能体插件与技能的主要宿主 IDE 保持高热度。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/react/react"&gt;react/react&lt;/a&gt;&lt;/strong&gt;
-Web 与原生界面的核心 UI 库，单日 +248 stars，仍是前端与 AI 应用界面开发的基础设施。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/rust-lang/rust"&gt;rust-lang/rust&lt;/a&gt;&lt;/strong&gt;
-主打可靠与高效的系统级语言，单日 +192 stars，在推理引擎与机器人底层软件中渗透率持续提升。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/astral-sh/ruff"&gt;astral-sh/ruff&lt;/a&gt;&lt;/strong&gt;
-用 Rust 编写的极快 Python linter 与格式化工具，单日 +169 stars，是 AI 工程项目代码质量流水线的常用组件。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;&lt;strong&gt;📄 论文速递&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;今日论文集中在空间-语言-动作模型、视觉规划与具身数据规模化三条主线。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.08373"&gt;SLA：通过持续预训练扩展空间-语言-动作模型（SLA: Scaling Spatial-Language-Action Model via Continual Pre-training）&lt;/a&gt;&lt;/strong&gt;
-提出在三维空间中同时强化语义理解与精确控制的空间-语言-动作模型，通过持续预训练弥补 VLA 基础模型空间表征不足的问题。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.08449"&gt;VFlash：基于 Flash 基元解码的快速准确视觉规划（VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding）&lt;/a&gt;&lt;/strong&gt;
-让机器人与自动驾驶模型以点、框、轨迹等视觉规划而非纯语言进行空间推理，实现更快更准的物理 AI 规划。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.07613"&gt;面向实时全波形 LiDAR Transformer 的强度引导 Token 缩减与物理感知增强（Towards Real-Time Full-Waveform LiDAR Transformers via Intensity-Guided Token Reduction and Physics-Aware Augmentation）&lt;/a&gt;&lt;/strong&gt;
-针对雾、雨、透明物体与低反射面等恶劣条件下的全波形 LiDAR 感知，用强度引导的 token 缩减与物理感知数据增强提升实时性。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.06817"&gt;Open-HumanScale：面向具身基础模型的人类与机器人经验规模化开放配方（Open-HumanScale: An Open Recipe for Scaling Human and Robot Experience for Embodied Foundation Models）&lt;/a&gt;&lt;/strong&gt;
-给出将第一视角人类视频转化为可泛化机器人策略的开放数据治理与训练配方，回应"数据规模如何转化为能力"的关键问题。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.02660"&gt;HeLM：面向非马尔可夫操作的分层显式语言记忆（HeLM: Hierarchical Explicit Language Memory for Non-Markovian Manipulation）&lt;/a&gt;&lt;/strong&gt;
-针对需要工作记忆的长程操作任务，为 VLA 模型引入分层显式语言记忆，缓解现有架构难以处理非马尔可夫决策的问题。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.06768"&gt;PyRUA-REAL：通过真实世界 RSI 的机器人探索与自适应学习（PyRUA-REAL: Robot Exploration and Adaptive Learning through RSI in the Real World）&lt;/a&gt;&lt;/strong&gt;
-研究由 GPT-6-Astra 等模型驱动的编码智能体如何把空间推理转化为可执行机器人行为，并在真实世界中形成持久能力提升。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.06741"&gt;TailSteer：面向抗漂移多轮图像编辑的轨迹尾部引导（TailSteer: Trajectory-Tail Steering for Drift-Resistant Multi-turn Image Editing）&lt;/a&gt;&lt;/strong&gt;
-针对多轮图像编辑中误差累积导致的视觉漂移，提出轨迹尾部引导策略，提升长程交互编辑的稳定性。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.05376"&gt;从自主智能体到认知共生体：迈向 AI 增强的人类智能（From Autonomous Agents to Cognitive Symbionts: Toward AI-Augmented Human Intelligence）&lt;/a&gt;&lt;/strong&gt;
-主张 AI 进展的评价标准应从"机器能独立做什么"转向人机认知协同，为个人智能体的设计目标提供新框架。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;</description>
-    </item>
-    <lastBuildDate>Mon, 07 Dec 2026 11:50:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:28:00 GMT</lastBuildDate>
   </channel>
 </rss>
