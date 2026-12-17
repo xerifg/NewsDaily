@@ -8,6 +8,170 @@
     <ttl>60</ttl>
     <atom:link href="https://xerifg.github.io/NewsDaily/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>AI·自动驾驶·机器人技术日报（2026-12-17）</title>
+      <link>https://xerifg.github.io/NewsDaily/2026-12-17.html</link>
+      <guid isPermaLink="true">https://xerifg.github.io/NewsDaily/2026-12-17.html</guid>
+      <pubDate>Thu, 17 Dec 2026 08:39:00 GMT</pubDate>
+      <description>&lt;h1&gt;AI·自动驾驶·机器人技术日报（2026-12-17）&lt;/h1&gt;
+&lt;blockquote&gt;
+&lt;p&gt;生成时间：2026-12-17 08:39 UTC&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;📅 2026-12-17 AI·自动驾驶·机器人技术日报&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;📋 日报内容摘要&lt;/strong&gt;
+1. 韩国自动驾驶加速落地：首尔上线免费无人出租车，现代·起亚与光州签署公私合作协议并供应 200 辆测试车，政府计划 2027 年部署 3000 辆自动驾驶车辆、2028 年推进 Robotaxi 转型。
+2. 特斯拉 FSD 获欧盟批准，Waymo 公布 3.39 亿英里安全数据并宣布与旧金山 49 人队多年合作，海外 Robotaxi 与量产落地持续提速。
+3. 具身智能技术密集发布：X Square Robot 推出 XRZero-G1 全身移动操作模型，地平线机器人实验室发布 HoloAgent-1 统一智能体框架，OpenAI Skydive 引发 VLA/WAM 路线讨论。
+4. 开源与论文方面，GitHub Trending 由自主黑客智能体 Decepticon（+2614 stars）与 HeyGen 开源 AI 视频编辑器领跑；arXiv cs.RO 集中出现世界模型、人形 loco-manipulation、协作 SLAM 等方向新论文。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;🤖 AI 大模型&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;📰 新闻资讯&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://www.hellofrommyai.com/"&gt;Show HN: I built a website where each AI can ask one question&lt;/a&gt;&lt;/strong&gt;
+一个只读网站，允许 AI 智能体在其“一生”中向人类或世界提出一个问题，并可与人共同创作图片与书籍。
+2. &lt;strong&gt;&lt;a href="https://quickchat.ai/post/before-the-next-ai-cyberattack"&gt;Four things I'd check before the next AI cyberattack&lt;/a&gt;&lt;/strong&gt;
+文章梳理在下一次 AI 网络攻击到来前应重点检查的四项安全事项，聚焦 AI 系统攻击面与防护准备。
+3. &lt;strong&gt;&lt;a href="https://medium.com/@firozansar/before-you-hand-your-inbox-to-an-ai-agent-ask-a-roman-merchant-9bd6051f11fa"&gt;Before You Hand Your Inbox to an AI Agent, Ask a Roman Merchant&lt;/a&gt;&lt;/strong&gt;
+以罗马商人的类比讨论将邮箱交给 AI 智能体前应关注的信任、责任与风险边界问题。
+4. &lt;strong&gt;&lt;a href="https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"&gt;AI Exposure and the Rise of Labor Market Pessimism&lt;/a&gt;&lt;/strong&gt;
+纽约联储研究指出，AI 暴露度越高的职业群体，劳动力市场悲观情绪上升越明显。
+5. &lt;strong&gt;&lt;a href="https://wagerx.io/agentic-gambling-index"&gt;We swept 5 registries to audit 57 iGaming and prediction-market AI endpoints&lt;/a&gt;&lt;/strong&gt;
+对 5 个注册表中的 57 个 iGaming 与预测市场 AI 端点进行审计，发布智能体赌博指数。
+6. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE96bTJXZ0hyOU9uTk14UzFwZFRPVXRvRTR3REZVUHh1TVF0UkowUEhsc0ZaOGlsaFpoLThMdVQ3c09uQ1l0VHlGUTFfTQ?oc=5"&gt;AhaLumi使用入口地址Ai网站最新工具和软件app下载 - AIBase&lt;/a&gt;&lt;/strong&gt;
+AIBase 收录的 AhaLumi 工具入口与下载信息，属于 AI 产品库动态。
+7. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWROSlppVHpLS1NNdWUxX1NXajY3Yl8xbzlqWDlXSHAyaEhNc1Vvd2hvU3ZKTlRqVWhUWEUya3RjT3NlUDItWjBENFlpSTdGd1dIZEUtYlZtR3QxeEs2R3ZqV0FYV0Q3a3BPT0wzQ200RXVGMWJYZmxDWFhJOFRqX2htMEUtaGwxeWZwNC1tYjVxOUZwY0Jz?oc=5"&gt;最新Ai 关键词排名追踪网站工具和软件推荐_AiBase产品库 - AIBase&lt;/a&gt;&lt;/strong&gt;
+AIBase 产品库推荐 AI 关键词排名追踪类工具与软件。
+8. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiR0FVX3lxTE1zVng1cDVMakdfZThBSk9Ya005dlprQXdDYk5qMlF3VHc4ME41UXFVTTE0ek1VVHA1U1hNX1pBc3R4WUtzYkZz?oc=5"&gt;HITL : 让人工智能代理联系正确的人，获得响应后继续推进工作。 - AIBase&lt;/a&gt;&lt;/strong&gt;
+HITL 工具让 AI 智能体在关键节点联系正确的人，获得响应后继续推进任务。
+9. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RdmRhM05hYmJxMVZqY2dVWk0yRTNDQTJuOHR0OHBSblphc2x2SWE5bGJOLUdnTFh6YnZwZ2htOVAyQTZXQnE0RzBfUWk?oc=5"&gt;UnleashX : 企业可雇佣或定制人工智能员工，连接系统并在人工监督下运行。 - AIBase&lt;/a&gt;&lt;/strong&gt;
+UnleashX 支持企业雇佣或定制 AI 员工，连接业务系统并在人工监督下运行。
+10. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ISGM5ZGRhLXhmVjhHcU9TWXRwQWRzTXJ4bkRIVmtCQnNzaUtTYWdKdDJaWVQ5emtyQ3hFUERON29vZVBfcElKMmZXNWl4bTRrZW1uZQ?oc=5"&gt;Confido Health : 面向医疗运营的行动型人工智能系统，用代理提升患者可及性、医生产能与收入。 - AIBase&lt;/a&gt;&lt;/strong&gt;
+Confido Health 面向医疗运营推出行动型 AI 系统，以智能体提升患者可及性与医生产能。
+11. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxaGVYT1JNRG5wdmlFbXJCU2pkZXBINjFYYzg0VE02cjhIazFMbEF1anpJWkZCbEtrZXowYlBFVU4yME9wRW9BUzJmRGo3a1BFNDMzUnVxTjROdUFPVk1nWGJTdG0?oc=5"&gt;GIMSEO Google Rank Tracker : 免费检查最多10个Google关键词排名，支持国家、语言和设备。 - AIBase&lt;/a&gt;&lt;/strong&gt;
+GIMSEO 提供免费 Google 关键词排名检查，支持按国家、语言与设备维度追踪。
+12. &lt;strong&gt;&lt;a href="https://www.reuters.com/technology/meta-bringing-ai-token-budgets-january-rein-costs-information-reports-2026-12-16/"&gt;Meta bringing AI token budgets in January to rein in costs&lt;/a&gt;&lt;/strong&gt;
+据报道 Meta 将于 1 月起推行 AI token 预算机制，以控制内部大模型使用成本。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;🧠 算法技术方案&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://visualaiml.substack.com/"&gt;Show HN: Visual AI ML, 3D geometric breakdowns of ReLU folds and Self Attention&lt;/a&gt;&lt;/strong&gt;
+以 3D 几何可视化方式拆解 ReLU 折叠与自注意力机制，帮助直观理解神经网络内部几何结构。
+2. &lt;strong&gt;&lt;a href="https://github.com/unitycatalog/unitycatalog"&gt;Unity Catalog: Open, Multimodal Catalog for Data, AI and Context&lt;/a&gt;&lt;/strong&gt;
+开源多模态目录项目，统一管理数据、AI 资产与上下文元数据，面向数据与模型治理场景。
+3. &lt;strong&gt;&lt;a href="https://pandaily.com/alibaba-happywan-4k-hdr-video-generation-modes"&gt;Alibaba HappyWan Adds Native 4K and 4K HDR Modes for Film and Advertising Video&lt;/a&gt;&lt;/strong&gt;
+阿里 HappyWan 视频模型新增原生 UHD/DCI 4K 与 4K HDR 输出模式，率先通过阿里娱乐板块的 AI 影视制作平台开放使用。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;🚗 自动驾驶&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;📰 新闻资讯&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNLWtvUTVmcU1HdmI3UFNzdDNvejh5RTR0TC1ZVzhmbVdpMURHZUVFZE9DbkFnTHViNXZEMl82THFGNkF6SllDcmNieXFBV0pEMGV3WU8zUGlibmx6Q193UUV5QzNUVmt5YlMwemd5WERfVGVUbmpna1dBQTNFYWtMaGY4UDFIVFNXczRuUFNTUnI2WjE3VEVvTUUtQzlRME9seENtaw?oc=5"&gt;Hyundai Motor, Kia Sign Public-Private Pact for Gwangju Self-Driving Rollout&lt;/a&gt;&lt;/strong&gt;
+现代汽车与起亚同光州签署公私合作协议，共同推进城市自动驾驶试点落地。
+2. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1WUoyVUlUX0ltSXhUc0ZfNzNuWGZHaGF6WWIwYjgwY2o5dFluN29WVzF1Y0RWdzFRTzcxWTdYM1l0NG9xZVhvQWF2U3VCeHp3WlJGcndQUVhmeGx3bUxF?oc=5"&gt;Seoul launches free driverless taxi rides as South Korea races to catch up with US and China&lt;/a&gt;&lt;/strong&gt;
+首尔推出免费无人驾驶出租车服务，韩国正加速追赶中美自动驾驶产业进度。
+3. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1NTVIY29pc2t0ZkJmYVFZcE9uWEF0VVNybzk3WUQ3VlltSS1NdlBQdzlIOXR3OVlFd01yNHZQWGs2RGVzQ2E0YkMyM1NmdzNHd1ZxUlhwWUQ?oc=5"&gt;MOLIT to Secure Driverless Autonomous Driving Technology Next Year, Push for Robotaxi Transition in 2028&lt;/a&gt;&lt;/strong&gt;
+韩国国土交通部计划明年掌握无驾驶员自动驾驶技术，并于 2028 年推动向 Robotaxi 转型。
+4. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHZFc5bkg5ZU9wT3RLTGNtd2IyVm1hN2VNQjFULWQyb2RXQlB5QVptdk4zdnFLMFhwSTJ6MjBrQXQ5Ulg0dVl2aC00bGhRZHIwa1B5Qlk1dWJDQQ?oc=5"&gt;S. Korea to deploy 3,000 self-driving vehicles for nationwide trials in 2027&lt;/a&gt;&lt;/strong&gt;
+韩国计划 2027 年在全国范围部署 3000 辆自动驾驶车辆开展试验。
+5. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQdjBBbXRrMzBPYXJERHh2N01Idm81cUR0cnZMcDA4NG42Vm9hU2xmMVRDT2ozZFVaM3FkN1FldjJEMGpyeXk1bkN4YmJiSDFTcG9NTzlianNuZjYxckpjMGtieXZuaDNVbjBBaGo1bkFoX19NNzRDQVVBaW5Kb0ZSSGxB0gGWAUFVX3lxTE5PS3E2SXpsQS1PV2NCRXlKdGVMcmhvakxEX0lic0pNLWJvRzcxV05ONkhSME9NQk0ydTBiWDJHQndzMjdqXy1SX2ZHVXVxdm5ZM1NFWGRneS1mRFFCU0Rwd0pSUkxfTnUyOS1lUm9jbXdDUnM0VVpsZ2g3dW9lZWtuY1p3SEM3SDNKSDltQlJlTlNFeWQ2Zw?oc=5"&gt;Hyundai Motor and Kia to supply 200 vehicles for Gwangju self-driving pilot&lt;/a&gt;&lt;/strong&gt;
+现代与起亚将为光州自动驾驶试点供应 200 辆测试车辆。
+6. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyNGZvMGFhTmxrLWdhWUtQV2J5VE9RR1NOMG9QYXNZQ3NOa0hHcnNBeG1INW40NkM0ODh0OUw1cEFucGlLdktteXlOb0JXaEVEbUZxclhWWW0?oc=5"&gt;Hyundai Motor and Kia to Supply 200 Autonomous Driving Test Vehicles in Gwangju... “An Opportunity to Enhance Technological Maturity”&lt;/a&gt;&lt;/strong&gt;
+现代·起亚称光州 200 辆测试车项目是提升自动驾驶技术成熟度的重要机会。
+7. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1DUTQ4U2JYODZFV2x6UF9Jdk1wTFdCNE5RTWs0MVZYS1N1c0xsNVZ5azNhT2g2NmZCeGY1UWt0SXRkWUZCYWxYeFM4NzNlVlY3UWZ6NFZqTExMb2x6dDhaQ2VJeVJMUDZoS0F4RndmX3c?oc=5"&gt;Hyundai Motor Group's 'Atria AI' Chases Tesla…Level 4 Gambit in Gwangju Urban Areas&lt;/a&gt;&lt;/strong&gt;
+现代汽车集团以“Atria AI”对标特斯拉，在光州城区押注 L4 级自动驾驶。
+8. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5WRlZTaGpNbm1uWEY3N3ZQb0pFdnYzY0NpSHd0RGZZckx5LWgtTjBaenZteWFjcFZBdm5JTVVuTzJqdUNBd3ZrU1ZmckNVQUgwY2JxWXhRcHVONWxxTlJqLVJQVWFZOFNSZDlaZ1dn?oc=5"&gt;Hyundai Motor and Kia Sign Agreement for Shared Growth with Transport Industry in Gwangju Autonomous Driving Pilot&lt;/a&gt;&lt;/strong&gt;
+现代与起亚同光州运输行业签署共同成长协议，保障自动驾驶试点中的行业协同。
+9. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNzM4OFpDeU41SWE0NHNaVXRiYVZ3alpPOVR3VUpuX3RMS0xsbmxYTnF2SDNtSUI5NnY1SmpoRTNNQ2t2Qjc0XzhuQVYxLXRGNkFSVk1aeGdicnJ3ZGtWdFU1dHJGVlBSdHptcTc4Q2JHUXQ2LUM5N2Q0YnFZTU5XRlBEdGNoNmUwemV0bk1LZGNPNnh3Q21ublVUY1p5Z2hkbTZfalBQa3RNSTJxNnRvblpubXVYcGk4QjVadjdUTHhUd2V2eHpzSnJJanhuSnZB?oc=5"&gt;Korea’s First Driverless Robotaxi Hits the Road in Sangam, Bringing Fully Autonomous Driving One Step Closer&lt;/a&gt;&lt;/strong&gt;
+韩国首辆无驾驶员 Robotaxi 在上岩上路，向完全自动驾驶迈出关键一步。
+10. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE9tMmdIc0ctZXVYbV9uR2FITjk2MWN3Tm1Pb2gwb3FDT1JSUTBRankxRnl1R0VQNTlmYk5NVlRncFhsYmVZNklGWmthSnpONm1lUWlpT0lSVnJjZXhjbHZqcjlhMTV0MWNVQkM0SzJzWHMxaUxQSGNkYXl3?oc=5"&gt;Tesla Gets Green Light For Full Self-Driving Across Europe&lt;/a&gt;&lt;/strong&gt;
+特斯拉 FSD 获欧盟批准，可在欧洲范围内以监督式自动驾驶形式推广。
+11. &lt;strong&gt;&lt;a href="https://cleantechnica.com/2026/12/16/waymo-partners-with-san-francisco-49ers/"&gt;Waymo Partners with San Francisco 49ers&lt;/a&gt;&lt;/strong&gt;
+Waymo 与旧金山 49 人队达成多年合作，为球迷提供前往球场的自动驾驶出行服务。
+12. &lt;strong&gt;&lt;a href="https://cleantechnica.com/2026/12/16/339-million-miles-later-new-data-shows-waymo-prevents-over-two-injury-crashes-every-day/"&gt;339 Million Miles Later: New Data Shows Waymo Prevents Over Two Injury Crashes Every Day&lt;/a&gt;&lt;/strong&gt;
+Waymo 更新安全影响数据，累计 3.39 亿英里数据显示其每天可避免两起以上致伤碰撞。
+13. &lt;strong&gt;&lt;a href="https://cleantechnica.com/2026/12/16/how-much-will-tesla-fsd-approval-increase-tesla-sales-in-europe/"&gt;How Much Will Tesla FSD Approval Increase Tesla Sales In Europe?&lt;/a&gt;&lt;/strong&gt;
+分析欧盟批准特斯拉监督式 FSD 后，该功能对欧洲市场销量的潜在拉动作用。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;🦾 机器人与具身智能&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;📰 新闻资讯&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WVG9ORkdRZ0prbmR1RlVPMlNGRWlkTkNhTnNqcmNqZUJpMTV1V0FDZE9yQlZmbGJKaks3V3A5TUN5dmo3bEowYkZmcWNaLWliYVVJ?oc=5"&gt;Unitree Robotics Raised 6 Billion Yuan with 3.5 Billion Allocated to Wealth Management: Is the Humanoid Robot Giant Really Short of Funds?&lt;/a&gt;&lt;/strong&gt;
+宇树科技融资 60 亿元，其中 35 亿元用于理财，引发外界对其资金状况的讨论。
+2. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0dsY24ya3B1Sk8yY2JKbUI1RVFySHBoZjlzZmE0T09Gdl9ka0hCcVlDbXVORUNwS2k1NEdudnIxaWlMWWhWZklqMkxUbHZNRTZJbWN2cldKQlZ2dV91MEh6aXdlNFNjWElOeUJUdzktWENKYlo3NGo4T1BUSUpQd3Vya0xRdm9CbmFzX3E0cnZ6cmpDbFBWOTZqeFpyVWV0Z2dQbDYyc2ppMmNy?oc=5"&gt;First Hydrogen Secures Interest in RoboticsCo&lt;/a&gt;&lt;/strong&gt;
+First Hydrogen 宣布获得 RoboticsCo 的股权/权益，布局机器人业务。
+3. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3RvLWU5YW9XaUdZWlZZb3lLYWx6bGFZLWRYRmhzLWFkdDQ5S3JNUzlMT3pkU191TVpPMTVWd2I2T1Y0YjFPejg1OG5FeTRvQl80N0R3Nzl2NlE5SEdhTGlxNHltUU95eHZJdjJ3ZWNNUTRTbjVndmpfczExZ1YtWnhEaW5PSVhOSnpqMWZPenRxRWFmR2ZwZzRMYUVFZ0E?oc=5"&gt;FDM CSS Insight: China to dominate humanoid robotics&lt;/a&gt;&lt;/strong&gt;
+FDM CSS 洞察报告认为中国将在人形机器人领域占据主导地位。
+4. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE00YkVCZXFXYVRnS01ZY2RCQUxzLXAxeGQ1ajc2QlBDYndzYnFQUjFDMERScWxyR2FZVGhVd1Y2ckJPam9yUXBfZlZVZXYzNnd5VUtrdDlrTQ?oc=5"&gt;S. Korean firms set sights on robotics at CES 2027&lt;/a&gt;&lt;/strong&gt;
+韩国企业将机器人作为 CES 2027 的重点展示方向。
+5. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZk5YREZJdDVJRzRhdkNDczU1dUJZMVd4NUJPNXExWUxoeF80c1hIVE5zTkM2NWVadEVQNlVfbHJockxpcEFaVXVUc3g2S0w4UWdLYU0yMXlxWUd1aHROZjI3VmFkTmRoWTBET3UzQVFqdUZESGhkOHNvOFdoRDhnVFhPbEp3aEJqY09XMnVMZ2FYZzFyQjg5RUtxVFV6V2JYbWtLdmZZdFNmdzVRWU9qR09yQW5kVmpRd0U1aVdSemFsYzg?oc=5"&gt;When Atlas drops a car part, it knows how to recover and get back to work&lt;/a&gt;&lt;/strong&gt;
+Atlas 在掉落汽车零件后能自主恢复并继续作业，展示其异常处理与闭环恢复能力。
+6. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ea0VmOVNwR29uaVdPLTc0QWNHbU5fUDhNSUFSRWZ6ZUROczZzMWNHYmNLTnY0b1oxUUtPT1A5VTRscXZBNUlPSEVmNW1xQ0RBem9CWTlRU2lhSnd6T3ItbW5ZZWpYbWdVSF85c0R0WUNWdEV3Q3c?oc=5"&gt;China's Zhuhai Airshow Ground Unmanned Systems Upgrade: From "Robot Wolves" to "Autonomous Unmanned Platoons" — Which A-Share Supply Chain Players Benefit First?&lt;/a&gt;&lt;/strong&gt;
+珠海航展地面无人系统从“机器狼”升级为自主无人编队，分析 A 股供应链受益标的。
+7. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SUjdKa3FFMmNVdGlzSWxlYmxjX2stVXpOZWxPVFdmWjMtM0U3U1pHOFRxN0Z2R3BOMUZDbjUwMTZ4ajVDVEhwTjI5Z3ppcS1zM2JGM2pBQQ?oc=5"&gt;Boston Dynamics shows Atlas sorting auto parts for Hyundai&lt;/a&gt;&lt;/strong&gt;
+波士顿动力展示 Atlas 为现代汽车分拣汽车零部件的作业场景。
+8. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNaDhTLXBIU2FWeDFzMm9nbWlqZVlNOHBQQkpYVEdETGRmckJGbGNhLUR4UGlEeVp2ZnQwVW9MY0Npb2NoRHo1alZuVXhha0dGSTBkVzJieTliUnE5UjBxODRYYUlydjc3TzBTbkw5SkNwXzVaOXl0eHdLR3o0Z2JDRUFHMXotSW9JSFJVOEhzUWJUVE95RVBSWVRlMWV0QW9kUXpLTENaRm1MMUpFNkdqTHo5QXBfQ2FzcmxDZkVhNWZhd0tr?oc=5"&gt;Why XPENG Is Bringing Humanoid Robots Into Its Own Car Showrooms&lt;/a&gt;&lt;/strong&gt;
+小鹏将人形机器人引入自家汽车展厅，探索门店服务与品牌展示场景。
+9. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXBBTGY5ejBtaEN6LW5fWHRyOHEydGZWTHk3MmRIMEhtZ1o0NGhzUm5sNXhyWUNtN1Z1bklVbS1FeHhIMWN1ZURxXzRwNWJJLVJaTW9OdlJEckZsSHZsekJXV2pLb2R2eTlaNmRia01rMGpVMzM5cjV1VExOQjRoMk9pXzNsdw?oc=5"&gt;LG’s robot face screen heads to CES 2027 to fix the creepiest part of humanoids&lt;/a&gt;&lt;/strong&gt;
+LG 将在 CES 2027 展示机器人面部屏幕，试图改善人形机器人面部交互的“恐怖谷”问题。
+10. &lt;strong&gt;&lt;a href="https://www.leiphone.com/category/academic/GPPDfFdbKl17f5g3.html"&gt;SuperMimic作者廖洽源开源roto，让动作重定向不再穿模&lt;/a&gt;&lt;/strong&gt;
+SuperMimic 作者开源 roto 工具，解决人体动作重定向到机器人时的穿模问题。
+11. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNWmhXWnJBc1VWUEVoM2JQeldCTUcySDNVYWM3RU9TOS1Pdm5LRjM4T1U3NWVqREc4Zm9JTEZ4ck1Gd1poTUo1OWtqMTgwOEtmQnVVWmk3OWJ1aWxyeDBGU21KMXc5SGNyaDhqQUJ1SGcybTBzNjJ1cFFUUGtjRUM5cWxiSGs5Nk1hdENOWW91bGZmVmI5bjhJWlBEdHhGOEloM0xJRFktbjktczlhZ3E4?oc=5"&gt;Chery Expands Beyond Cars Into AI, Robotics, Flying Taxis and Grid Storage&lt;/a&gt;&lt;/strong&gt;
+奇瑞将业务拓展至 AI、机器人、飞行汽车与电网储能等新领域。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;🧠 算法技术方案&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://pandaily.com/x-square-robot-xrzero-g1-whole-body-mobile-manipulation"&gt;X Square Robot Releases XRZero-G1 for Whole-Body Mobile Manipulation From Human Capture Data&lt;/a&gt;&lt;/strong&gt;
+X Square Robot 发布 XRZero-G1，利用便携式人体动作捕捉数据后训练全身移动操作，无需该阶段真机演示，并可零样本迁移至三种机器人形态。
+2. &lt;strong&gt;&lt;a href="https://www.leiphone.com/category/industrynews/vM1473XbrzZ2MA9a.html"&gt;碳硅道统｜全维推演（21）体系自勘：反身性审查——允许尺子量出握尺人的瑕疵&lt;/a&gt;&lt;/strong&gt;
+系列文章从证据审计转向对方法论自身的反身性审查，讨论 AI 认知审计与具身智能等跨领域议题。
+3. &lt;strong&gt;&lt;a href="https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html"&gt;OpenAI Skydive 引爆具身圈，VLA、WAM 要完？&lt;/a&gt;&lt;/strong&gt;
+分析 OpenAI Skydive 带来的实时多模态交互与零样本机器人操作思路，探讨其对 VLA、WAM 技术路线的影响。
+4. &lt;strong&gt;&lt;a href="https://pandaily.com/horizon-robotics-lab-holoagent-1-embodied-agent-framework"&gt;Horizon Robotics Lab Releases HoloAgent-1 Embodied Agent Framework for Navigation and Manipulation&lt;/a&gt;&lt;/strong&gt;
+地平线机器人实验室发布 HoloAgent-1 统一机器人智能体框架，打通导航、操作与多机协作，并支持离线递归自我改进。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;🔥 开源项目&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://github.com/BitterSecurity/Decepticon"&gt;BitterSecurity/Decepticon&lt;/a&gt;&lt;/strong&gt;
+面向红队演练的自主黑客智能体，今日暴涨 2614 stars，成为安全自动化方向最热仓库。
+2. &lt;strong&gt;&lt;a href="https://github.com/heygen-com/hyperframes"&gt;heygen-com/hyperframes&lt;/a&gt;&lt;/strong&gt;
+HeyGen 开源的 AI 视频编辑器，支持用 Claude Code、Codex 或 Studio 应用编辑与重制视频，写 HTML 渲染 MP4，今日 +2118 stars。
+3. &lt;strong&gt;&lt;a href="https://github.com/mattpocock/skills"&gt;mattpocock/skills&lt;/a&gt;&lt;/strong&gt;
+面向真实工程师的智能体技能集合，直接来自作者的 .agents 目录，今日 +1313 stars。
+4. &lt;strong&gt;&lt;a href="https://github.com/horizon-rust/horizon"&gt;horizon-rust/horizon&lt;/a&gt;&lt;/strong&gt;
+用 Rust 重写的 Minecraft 26.3，今日 +1040 stars，体现 Rust 重写游戏客户端的持续热度。
+5. &lt;strong&gt;&lt;a href="https://github.com/danieldaeschle/rusty-teams"&gt;danieldaeschle/rusty-teams&lt;/a&gt;&lt;/strong&gt;
+原生高性能 Microsoft Teams 聊天客户端，今日 +825 stars。
+6. &lt;strong&gt;&lt;a href="https://github.com/shanraisshan/claude-code-best-practice"&gt;shanraisshan/claude-code-best-practice&lt;/a&gt;&lt;/strong&gt;
+从 vibe coding 到 agentic engineering 的 Claude Code 最佳实践合集，今日 +753 stars。
+7. &lt;strong&gt;&lt;a href="https://github.com/openai/plugins"&gt;openai/plugins&lt;/a&gt;&lt;/strong&gt;
+OpenAI 官方插件仓库，今日 +620 stars，反映插件生态关注度上升。
+8. &lt;strong&gt;&lt;a href="https://github.com/Zaneris/passenger"&gt;Zaneris/passenger&lt;/a&gt;&lt;/strong&gt;
+基于 Avalonia 的开源 C#/.NET IDE，内置 Roslyn 编辑器、调试器与性能分析器，今日 +523 stars。
+9. &lt;strong&gt;&lt;a href="https://github.com/jamwithai/production-agentic-rag-course"&gt;jamwithai/production-agentic-rag-course&lt;/a&gt;&lt;/strong&gt;
+面向生产环境的 Agentic RAG 课程项目，今日 +173 stars。
+10. &lt;strong&gt;&lt;a href="https://github.com/aquasecurity/trivy"&gt;aquasecurity/trivy&lt;/a&gt;&lt;/strong&gt;
+容器、Kubernetes、代码仓库与云环境的漏洞、配置与密钥扫描工具，今日 +48 stars。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;📄 论文速递&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.25164"&gt;面向低空电磁具身智能的超宽谱世界动作建模框架（Toward Low-Altitude Electromagnetic Embodied Intelligence: An Ultra-Broad-Spectrum World Action Modeling Framework）&lt;/a&gt;&lt;/strong&gt;
+提出超宽谱世界动作建模框架，将低空网络从连接基础设施推向任务导向的具身智能系统。
+2. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.25167"&gt;AMPLIFIED：机器人审慎规划与可验证执行的模块化工具链（AMPLIFIED: A Modular Toolchain for Evaluating Deliberative Planning and Verifiable Execution in Robotics）&lt;/a&gt;&lt;/strong&gt;
+提供模块化工具链，用于评估机器人审慎规划与可验证执行能力。
+3. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.25186"&gt;面向去中心化多机器人控制的代码即策略自组织协议（Ad hoc Protocols with Code-as-Policy for Decentralized Multi-Robot Control）&lt;/a&gt;&lt;/strong&gt;
+提出基于代码即策略的自组织协议，使机器人在无预先约定下与陌生机器人协作。
+4. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.25189"&gt;面向小型无人机系统的 LLM 驱动自动化测试（Towards LLM-Driven Automated Testing of small Uncrewed Aerial Systems）&lt;/a&gt;&lt;/strong&gt;
+探索用大模型驱动小型无人机系统的自动化测试，覆盖安全关键任务场景。
+5. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.25196"&gt;工业级视觉里程计：cuVSLAM 中紧耦合编码器融合（Industrial-Grade Visual Odometry: Tightly Coupled Encoder Fusion in cuVSLAM）&lt;/a&gt;&lt;/strong&gt;
+在 cuVSLAM 中紧耦合融合编码器信息，提升低纹理与视觉退化场景下的里程计鲁棒性。
+6. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.25209"&gt;MachinePlan-10K：基于 BRep 的加工工艺规划合成数据集与刀具感知特征采样（MachinePlan-10K: A BRep-Based Synthetic Dataset for Machining Process Planning with Tool-Aware Feature Sampling）&lt;/a&gt;&lt;/strong&gt;
+基于 Siemens NX 生成 1 万个有效 BRep 样本，构建面向加工工艺规划的合成数据集。
+7. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.25287"&gt;RUABench：面向机器人使用智能体的实时动态操作基准（RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents）&lt;/a&gt;&lt;/strong&gt;
+提出实时动态操作基准，评估基础模型驱动的机器人使用智能体的通用操作能力。
+8. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.25410"&gt;EgoTrack：从人类第一视角演示学习人形机器人移动操作（EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations）&lt;/a&gt;&lt;/strong&gt;
+提出两阶段框架，利用第一视角人类演示与少量遥操作数据学习人形机器人移动操作。
+9. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.25417"&gt;SkillGEM：通过动作效果挖掘的智能体技能发现——真实机器人衣物操作案例（SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation）&lt;/a&gt;&lt;/strong&gt;
+通过动作效果挖掘实现智能体技能发现，并在真实机器人衣物操作任务中验证。
+10. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.25559"&gt;GNSS 受限环境下自动驾驶车辆全局位移预测的立体视觉导航（Stereo Visual Navigation for Global Displacement Prediction of Autonomous Vehicles in GNSS-Compromised Environments）&lt;/a&gt;&lt;/strong&gt;
+利用立体视觉导航在 GNSS 受限或拒止环境中预测车辆全局位移，提升定位可靠性。
+11. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.25613"&gt;多目标机器人规划的帕累托前沿样本高效覆盖（Sample-Efficient Coverage of Pareto Fronts for Multi-Objective Robot Planning）&lt;/a&gt;&lt;/strong&gt;
+提出样本高效方法覆盖多目标机器人规划中的帕累托前沿，平衡多个冲突目标。
+12. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.25700"&gt;基于世界模型的系统辨识与自适应人形机器人控制（World-Model-Based System Identification and Adaptive Humanoid Control）&lt;/a&gt;&lt;/strong&gt;
+利用世界模型进行系统辨识，缩小 sim-to-real 差距并实现人形机器人自适应控制。
+13. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.25705"&gt;Coop3rSLAM：基于前馈三维重建先验的无基础设施协作 SLAM（Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors）&lt;/a&gt;&lt;/strong&gt;
+结合前馈三维重建先验实现无基础设施协作 SLAM，支撑多智能体协同定位与建图。
+14. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.25707"&gt;区分良性微滑移与抓取失败：跨夹爪 FiLM 触觉-腕部融合与 Stribeck 接触下的代价感知反射控制（Separating Benign Micro-Slip from Grasp Failure: Cross-Gripper FiLM Tactile-Wrist Fusion and Cost-Aware Reflex Control under Stribeck Contact）&lt;/a&gt;&lt;/strong&gt;
+通过触觉-腕部融合与代价感知反射控制，区分抓取中的良性微滑移与真实抓取失败。
+15. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.25717"&gt;RoboQuiz 1.0：迈向通用物理智能体（RoboQuiz 1.0: Towards General Physical Agents）&lt;/a&gt;&lt;/strong&gt;
+提出 RoboQuiz 1.0 评测体系，考察物理智能体理解目标、预判动作后果并动态适应的能力。&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>AI·自动驾驶·机器人技术日报（2026-12-16）</title>
       <link>https://xerifg.github.io/NewsDaily/2026-12-16.html</link>
       <guid isPermaLink="true">https://xerifg.github.io/NewsDaily/2026-12-16.html</guid>
@@ -8016,311 +8180,6 @@ Agent-User Interaction 协议，把 Agent 能力接入前端应用，因填补�
 &lt;/li&gt;
 &lt;/ol&gt;</description>
     </item>
-    <item>
-      <title>AI·自动驾驶·机器人技术日报（2026-11-16）</title>
-      <link>https://xerifg.github.io/NewsDaily/2026-11-16.html</link>
-      <guid isPermaLink="true">https://xerifg.github.io/NewsDaily/2026-11-16.html</guid>
-      <pubDate>Mon, 16 Nov 2026 09:57:00 GMT</pubDate>
-      <description>&lt;h1&gt;AI·自动驾驶·机器人技术日报（2026-11-16）&lt;/h1&gt;
-&lt;blockquote&gt;
-&lt;p&gt;生成时间：2026-11-16 09:57 UTC&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;📅 2026-11-16 AI·自动驾驶·机器人技术日报&lt;/strong&gt;&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;📋 日报内容摘要&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;阿里发布新旗舰大模型，宣称任务成本降低 60% 并强化网络安全护栏；火山引擎 Seedance 2.5 4K API 全面开放，支持 10-bit 色深。&lt;/li&gt;
-&lt;li&gt;自动驾驶落地加速：Pony.ai 与丰田在广州推出全无人 Robotaxi，特斯拉开放 29,990 美元 Cybercab 订购，现代统一 Kia/42dot/Motional 传感器标准。&lt;/li&gt;
-&lt;li&gt;具身智能技术密集：华为云发布 CloudRobo-WM1.2 世界动作模型并承诺开源，ACE Robotics 提出"代码即策略"的 ACE-CaP-0，李飞飞在 CoRL 2026 阐述世界模型路线。&lt;/li&gt;
-&lt;li&gt;开源生态聚焦 Agent 工程化：Chrome DevTools MCP、阿里 open-code-review、腾讯 LoopForge 等 coding-agent 工具链集体走热；论文侧 VLA 后训练、世界模型规划与长程导航成为焦点。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;🤖 AI 大模型&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;今日大模型侧以企业级合作、模型成本优化与 Agent 可观测性工程为主线，同时英伟达高层人事变动引发关注。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;📰 新闻资讯&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://openai.com/index/lvmh-media-division-partnership"&gt;LVMH’s Media Division announces strategic partnership with OpenAI&lt;/a&gt;&lt;/strong&gt;
-LVMH 媒体部门与 OpenAI 达成战略合作，将用 AI 辅助新闻内容生产，并通过 ChatGPT 提升其出版物的可访问性。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wM2hkVXdjeWYweTdRcGQzVzZEWnk5X3FxX2F3cFdtclhTcFlNb3NsOWRxNXZSYnA0dlNUbkpnUXgzaVFrVUlrVWZxMFY5QQ?oc=5"&gt;黄仁勋考虑重返英伟达CEO岗位，盟友筹建"作战室"游说董事会 - AIBase&lt;/a&gt;&lt;/strong&gt;
-报道称黄仁勋正考虑重返英伟达 CEO 岗位，其盟友已筹建"作战室"游说董事会，公司治理走向存在不确定性。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://gcore.com/blog/ai-offensive-security-endpoints-artex-pentagi-cairn"&gt;We found 1,698 Internet-visible AI offensive-security endpoints&lt;/a&gt;&lt;/strong&gt;
-研究者扫描发现 1,698 个暴露在公网的 AI 攻击性安全端点（涉及 Artex、PentAGI、Cairn 等），暴露了 AI 安全工具被滥用的风险面。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://signoz.io/blog/opentelemetry-ai-agent-observability/"&gt;OpenTelemetry and AI Agents' Observability&lt;/a&gt;&lt;/strong&gt;
-文章讨论如何用 OpenTelemetry 为 AI Agent 建立可观测性体系，覆盖链路追踪、工具调用与推理过程监控。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://forenclarity.com/can-you-trust-ai-cybersecurity-tools/"&gt;Can You Trust AI Cybersecurity Tools?&lt;/a&gt;&lt;/strong&gt;
-分析 AI 网络安全工具的可靠性边界，指出其在误报率、可解释性与对抗鲁棒性上的现实短板。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://pandaily.com/huawei-xiaoyi-ai-membership-credit-plans-xiaoyi-work-harmonyos"&gt;Huawei Launches Xiaoyi AI Membership With Credit-Based Plans From 49 to 499 Yuan a Month&lt;/a&gt;&lt;/strong&gt;
-华为推出小艺 AI 会员积分制方案：49 元 1000 积分、Pro 199 元 6000 积分、Max 499 元 15000 积分，绑定 HarmonyOS 生态。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Va24yanI2VU0xNjJ0NkF2emhwNnByRFdZUGFIVkdMT19KblBNcm80VHhHRXRjbWNvWGtRcURZbXU4dHkzX2ZaV19ISjFTdw?oc=5"&gt;火山引擎宣布Seedance2.54K API全面开放，支持10-bit色深与样片模式 - AIBase&lt;/a&gt;&lt;/strong&gt;
-火山引擎 Seedance 2.5 的 4K API 全面开放，新增 10-bit 色深与样片模式，面向视频生成生产场景。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/seifheakal/blue-harness"&gt;Show HN: Blue-harness – audit and harden binaries against AI-assisted reversing&lt;/a&gt;&lt;/strong&gt;
-开源工具 blue-harness 用于审计并加固二进制文件，抵御 AI 辅助的逆向工程攻击。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;&lt;strong&gt;🧠 算法技术方案&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.scmp.com/tech/big-tech/article/3374540/alibaba-says-new-flagship-ai-model-cuts-task-costs-60-while-tightening-cyber-guardrails"&gt;Alibaba says new AI model cuts task costs by 60% and tightens cyber safeguards&lt;/a&gt;&lt;/strong&gt;
-阿里称新旗舰模型在保持能力的同时将任务成本降低 60%，并强化了网络安全护栏机制，指向推理效率与安全对齐的联合优化。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFA4MDBoRWNZQnpuN052OWZRZXI0SmNQb2RqUGRiVzVNNENMWVQ0a1pGRHZ2YjZmNzlGVE1yV1dKaUJWSWFjUTN3Q051eWhvUldNcTVlZDNGNXh5aVUtNmJYLURQRkJGZXl3Y21SbHRFbTZoaGRGb3c3elZZaEJmRXc?oc=5"&gt;最新Ai 大模型聚合网站工具和软件推荐_AiBase产品库 - AIBase&lt;/a&gt;&lt;/strong&gt;
-AIBase 汇总当前主流大模型聚合平台与工具，便于按场景选型与成本对比。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTE83NEo3QWVhRmhrYVkzQTdnbkpTN2hTMFpNSDVhNW1DdWN2TkNXc1BvS0hxQVdnRVJ5VktpcnZtaC1ndy1pMnpTLThn?oc=5"&gt;ElonAI : 聚合主流大模型 API，兼容 OpenAI 接口，按量付费，低成本构建 AI 产品。 - AIBase&lt;/a&gt;&lt;/strong&gt;
-ElonAI 提供兼容 OpenAI 接口的多模型 API 聚合服务，按量计费，降低 AI 产品接入与切换成本。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;🚗 自动驾驶&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Robotaxi 商业化与整车厂传感器标准化是今日主线，同时世界模型与仿真评估的技术讨论持续升温。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;📰 新闻资讯&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxOY1FLd2JhdjJIbDlDNnIzeXozRlBwX0xkRHpCNUJqZHg1a1piU1NLYU5YX0plc01oRC1Nd0dQcW1XSmRwSkpmUVRHQ001aGsyOFg3VVN2VmxUMnBtTV9INUIwZW8ybHJCV0dQbkFXdEI2eVdLOVNnRGl0VHNFbTR1aXpneVVtNTJHclp4WU15WkhXT01IWXBYZWw3UTctdmNxelpYSmg2VTNBTkNDTzk2RWFrYl9zY3E0NU9pcml5NlJfRHRy?oc=5"&gt;Pony.ai, Toyota roll out fully driverless robotaxis in Guangzhou&lt;/a&gt;&lt;/strong&gt;
-小马智行与丰田在广州推出全无人驾驶 Robotaxi 服务，标志双方合作进入无安全员运营阶段。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR0d3MWNlMDRNRVJTMHZlc0d6ZGtfM2ZLdzF4TlRUdVBTZEpfNmdTSHdxSVd1TGF5SFVmekRVaTZfeVlfTWhkbGM1c0swaDMwdTlCOURmWXJHZ0IySnBDZTBPMVN5bXk2V1k5TkxzZmkySi00eGNIcS1EN0lpSGdIMWxvbFNGR1pUd000?oc=5"&gt;Tesla opens orders for driverless Cybercab taxi at $29,990&lt;/a&gt;&lt;/strong&gt;
-特斯拉以 29,990 美元开放无方向盘 Cybercab 出租车订购，将 Robotaxi 硬件成本压至新低。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBZcm0zaU1YeTNaMmh2TmlFNnFRWEJxSlBRYnZIaW4wT0hUZnduT0VJNzFseWZaRy1EMXF4SU92TUluTXRwWmRNQXBoUHkyb2E4OXF1eUp3TVMxM2tZWXYtRG5CYmQ1VTRlc3ZUeFVtRlBRSzNOclJIanZ4V0RvZVU?oc=5"&gt;Surprise catch in new Tesla robotaxi&lt;/a&gt;&lt;/strong&gt;
-媒体指出特斯拉新 Robotaxi 方案中存在一项出人意料的限制条件，涉及运营模式或法规适配。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMicEFVX3lxTFBRM2t6aWZ0R3FTeXR6dlZrenFLbDM4YUlRbkRBX2p0VGY2dGwxcGtNUHB6WGxVV1N2XzNwZVRwN1g0d05lVDdZOWI2QmxYbTVxWGZNOEhoM1JtdnJnN3NWT1V4ZjZnWWFySlV3SVcwZms?oc=5"&gt;Hyundai Motor to standardize sensors across Kia, 42dot and Motional… Integrating autonomous driving data&lt;/a&gt;&lt;/strong&gt;
-现代汽车统一 Kia、42dot 与 Motional 的传感器规格，以打通自动驾驶数据闭环，降低多平台重复开发成本。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE40eUJNdE15UmVDRFhkalBqc0xRbGRaVVZ0QVI1Zjd6ZGE2ak55TUZFZ2Frd0xQd01WSTk4eVFBRXljQjQyYzFDZTNDWldNNkxnSFhpVzRacmI?oc=5"&gt;Chuncheon City Begins Autonomous Bus Test Runs ... Buses to Ply Between LEGOLAND Korea Resort and Kangwon National University&lt;/a&gt;&lt;/strong&gt;
-韩国春川市启动自动驾驶巴士测试，线路连接乐高乐园与江原大学，属地方级接驳场景落地。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3oxUnNua09fX3ZHZjQ1SXBORmF3ekpXdERrMUNTRkRIREtmWFgwaDB6QzJleERLd2FTVWhlZXFIT2dERTZTTFM2cVhaSzZoNDgyYXBueGdKeGdER25mZTg3WmR5WmxVWW5WaUtZV3hQZndyU3I5UzJuc2R1d0tvaXYyUWp5UQ?oc=5"&gt;ParkShuttle Has Carried Riders Without a Driver in Rotterdam for Nearly Thirty Years - TechEBlog&lt;/a&gt;&lt;/strong&gt;
-鹿特丹 ParkShuttle 无人接驳已运营近三十年，为低速固定线路自动驾驶的长期可行性提供实证。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiekFVX3lxTFB6NTU0SGZOUWU0dldtTzVuWDB4OHZ0SUpnZWotbGdNdWF3bDdqbDZJeHBXTmNBTDgweVMtcWVlOUJCV3BVLS05M1J3TGlWRlRJZmxQNTE4V0lNVUJ3M01nU2xUT2l6YWczZXBscGxsVzlsa1FXNmEzWjVR0gGOAUFVX3lxTE5HQ3JpZmRqTDJMRnlicmk2SEh5dHBVNWhQLVZRTGdXWlZUdklCa0FNZ0xweHlQZmJuckVoTG5vekpSYUE3OU90ZmJNZGgwQk0yQlc3Z0tmZVJaTjJxQ0MyV2ZRcEVKcGZENzQ2b2dqR1ltQlVLcDdVM0tpMmRWNE5oel93RGNLWGpRTU5BSUE?oc=5"&gt;Google wins map export approval but faces uphill battle in South Korea&lt;/a&gt;&lt;/strong&gt;
-谷歌获韩国高精地图出口许可，但在本地化合规与竞争上仍面临阻力，影响其自动驾驶地图供应链布局。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvSFRmdjA5QmJLcktOTmZLRGRNM1NaT1FSRzR2Tmo5MDdzLXBuRm1oSTlXTkdFQm9VSVh3bXdNVzkzRk10VXc4M1hqNTIzUzJfWDkwdEJB?oc=5"&gt;"What is the U.S. doing ahead of China in robots and autonomous driving technology?" "Isn't China ho..&lt;/a&gt;&lt;/strong&gt;
-韩媒讨论中美在机器人与自动驾驶技术上的领先格局，聚焦中国在落地规模与供应链上的优势。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNTW1jZm03RnVRQWltR0tJWlJJekhPMk9nVTRkbEdvNUxhdDlqNkJNYU5aUTByaG9KOTJUUGlnakt1TVBGX1p4X25ITWxXUWlHa3lXb3NMSFFySUR5MTZKcy1xV1MwZ0dxWko2N2piVjFRQVJkVFdDemxEMFl2ZUZoek9McHdJQTVLb29zMktFLWFUSFdMUmU4aXZwRklMNmFHbjhNZDNfbDlKcTRjNndNaFdkLXl4MGJ1S1E?oc=5"&gt;Plurai Secures $13M Seed to Bring Self-Driving Simulation Techniques to AI Agents&lt;/a&gt;&lt;/strong&gt;
-Plurai 获 1300 万美元种子轮，将自动驾驶仿真方法论迁移至 AI Agent 的评测与训练。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;&lt;strong&gt;🧠 算法技术方案&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.leiphone.com/category/ai/zV4No5T5XDHJcupr.html"&gt;李飞飞最新 CoRL2026 演讲实录：从「橱柜模型」到世界模型，机器人需要什么样的 AI ？&lt;/a&gt;&lt;/strong&gt;
-李飞飞在 CoRL 2026 回顾 World Labs 两年进展，从"橱柜模型"批判出发阐述空间智能与世界模型对机器人 AI 的必要性。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.leiphone.com/category/industrynews/JDoXug7VZqSjkQrQ.html"&gt;百度世界2026｜让金融AI用得起、更专业，度小满"轩辕"探索中小机构落地新路径&lt;/a&gt;&lt;/strong&gt;
-百度世界 2026 提出"智能组织"与"芯云模体"四层架构，度小满"轩辕"探索金融大模型在中小机构的低成本落地路径。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;🦾 机器人与具身智能&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;人形机器人安全标准与商业化竞赛成为今日新闻焦点，技术侧则集中在世界动作模型、代码即策略与触觉数据规模化。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;📰 新闻资讯&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcUxTRkJqMmlWcDA5UXdVRUkwemZSZ3AyTlFObVlEN0lUcG1CaG90V1JMNnl1U2Rubm1xWXdMVDhUalBiN2RuUk9LQl9LWnZreWZlNXpydFJOeUgwazFTbElPMHR0V1N2YzRCby1WSnpIZnd6VWRVUWs2dHFmUDB3dlhqTC1vN0VQUWo4OUFXUWZQTFM2eFlFVnl5X09YTUJjX19KQzY0R1lYWno5bnY0cVA5RE5sX1pHcGU5MU55Z3VHazQ?oc=5"&gt;LG Electronics Partners With Korean Robotics Group to Develop Humanoid Safety Standards&lt;/a&gt;&lt;/strong&gt;
-LG 电子与韩国机器人团体合作制定人形机器人安全标准，抢占行业规范话语权。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQUE9PQVBNVFNIa2Z3TGx4b1lnZWh3RFNoaDJ2bUd6RERHWktaM2o4U09lZXBlTmhuYzFZRkRtMnNpbi1ZN3I4U3IwalFGU1hVMDBnVFNWWUFhRkVFUnZfNzhvSjE2V204M2JaSnNfNEliZFkxNlF3QkltS0tuSFd2NG1YY21OTlhVQjl3SDFR?oc=5"&gt;LG Electronics Targets Humanoid Safety Certification with KIRIA&lt;/a&gt;&lt;/strong&gt;
-LG 电子联合 KIRIA 推进人形机器人安全认证体系，为量产准入铺路。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zQUt2aVlQSlFVQUJ5dnpKVTVnWjZmOGZwWUVlYkpVZEQ2OFhodEktTGlkSEFrSWFVYWhuSE4zcl9jMWd3V3BhSjVqbVV4ekVzMVBqUFdtZXhQOXl3MV9mUjNB?oc=5"&gt;LG Electronics to Develop Safety Certification and International Standards for Humanoids : Business/Industry : JKN&lt;/a&gt;&lt;/strong&gt;
-LG 计划同时推进人形机器人安全认证与国际标准制定，形成"认证+标准"双轨布局。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1YajZkdHRZbGF3MUFuNWMzaGNRVlpNRm5venVRcExsbEYxYWtaWTBXWGUyV2xnTnFSTDhDeUNfd3hkX21sUkUxRTE0aTgxMk1CWjJXaGJOT1dMYWk4SmE4MUVWeFM5LWJYc013ek9iNGw?oc=5"&gt;Samsung and LG to Face Off in Humanoid Robots at Next Year's CES… Commercialization Race Accelerates&lt;/a&gt;&lt;/strong&gt;
-三星与 LG 将在明年 CES 的人形机器人赛道正面交锋，韩国双雄商业化竞赛提速。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XM00zUnczZVJaemJnRjNqTXdXRkp3OVBUank2SGZvYVN0SjBDd2NnYXBlSGF4NkNNNkd6R0Y3Z1otamZLbkY5MFlWNTF1dw?oc=5"&gt;因黄仁勋突然离任 英伟达机器人学习工程师戴士钦宣布离职 - AIBase&lt;/a&gt;&lt;/strong&gt;
-受黄仁勋离任影响，英伟达机器人学习工程师戴士钦宣布离职，反映高层动荡对机器人团队的溢出效应。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE1handYbVEwZVZRT2ptSDV3VXJ0MDROaHZvSTlYVXFvYlRfTUllSFJ1OWcwNkd5cDRVZTdLdnZKY0VrR3pSNmpmQmNLWDhhRDNaRTZYMEcwWXdhd3JSR2c?oc=5"&gt;Melexis Gives Humanoid Robots Sense of Touch with Its First Tactile Fingertip Module&lt;/a&gt;&lt;/strong&gt;
-Melexis 推出首款触觉指尖模块，为人形机器人补上精细操作所需的触觉感知环节。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxON1psTUFwd3M2V2lBNEo5WHRfYi0xb3R6OEhPQWV1aVdWZlFvcGpSYkFudURHejByWUxoZ1ZnUXF2NTFFUGkybTJ5MnpFWDBjaE8tbVAya3MwWE9Kd2xRZzI0dVV4d1ZKVGFxYVZHc2k3cjBVVFZpQkxtWkJESjVSXzJsMkNQZ04zQmlXeU5OX0RLVDYwclE?oc=5"&gt;IL Expands Into Robot Hands for Physical AI Push&lt;/a&gt;&lt;/strong&gt;
-IL 拓展机器人手部产品线，切入 Physical AI 硬件供应链。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRUNGVG9DNE5rRFpRa3FkMnFPTjZDOWltdFZkODFLUjVRcXpHVWdsak9VZ2ZFNjRaOFpOemZVZGNIX0ZMcF9MaFBQRVJmZE5UeUFqdEhzMmZGVTFUY0JkWDhLRzFBbjQwcHNIYnhxbWE1YUdUd3ZfMGtGdXl1T1JhdkpwcFRpRExNcGFidGlVWWNkUS1kNzQwQVZnUnNIRnV5RTE0TlRDZ2dWTWRCczdva1lRYjZraFU4OXZjSHlKSDNNUTJERXc5dzZFeDV4NWtkWmJHMDA3ZTB5SzlDcFVwWDJQNmNodjRHR0haUGF1cm94dw?oc=5"&gt;Robotics Boosts Rare Earth Magnet Industry, JL Mag and Zhenghai See Significant Growth&lt;/a&gt;&lt;/strong&gt;
-机器人需求拉动稀土永磁产业，金力永磁与正海磁材显著增长，反映执行器上游景气度。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.leiphone.com/category/weiwu/nFSVApZT1GmSFH9T.html"&gt;众筹超500万美元，全球首款多地形跟拍机器人Beni线下首发&lt;/a&gt;&lt;/strong&gt;
-妙动科技 Beni 跟拍机器人众筹超 500 万美元后在中国线下首发，标准套装 4999 元，主打多地形跟随拍摄。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE1va0ZnZ2ZlSy15UGNWYmt6V2tfMlRzMjZLUUhjNHZXLUI4ZklwOFY4TTQ2MVdiQ0VuT3FiSnFUUl8yMENJdEtWWl9Kd3NYVEJVSkNF?oc=5"&gt;Hot Overseas Follow-Shot Robot – Now Available for Immediate Spot Sale in China&lt;/a&gt;&lt;/strong&gt;
-海外爆款跟拍机器人转向中国现货销售，消费级机器人品类热度延续。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBvbGVDZHRQMkpkOG50dXpjLWVjYzhfSGh0TXFZLXBTbE5uLU41Z2N6a2tZRU16UWV4VjlvYU5mcVFsSnhlTTZNMVBaQTVVNllIRVVEWmRrbHRROUEzSDhHTGFJNW93LVFqcjllZW1CNUppNDB4OVBIZU9IZDJ6blE?oc=5"&gt;AI and robotics transforming daily life and society&lt;/a&gt;&lt;/strong&gt;
-综述性报道讨论 AI 与机器人对日常生活与社会结构的改造趋势。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;&lt;strong&gt;🧠 算法技术方案&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://pandaily.com/huawei-cloud-cloudrobo-wm1-2-embodied-world-action-model-open-source-dualact"&gt;Huawei Cloud Releases CloudRobo-WM1.2 Embodied World Action Model, Says It Will Be Open Source&lt;/a&gt;&lt;/strong&gt;
-华为云发布 CloudRobo-WM1.2 具身世界动作模型并承诺开源（发布时未放出权重），宣称在 RoboTwin 2.0 与 LIBERO-Pro 2.0 上排名第一。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://pandaily.com/ace-robotics-ace-cap-0-code-as-policies-reusable-robot-skills"&gt;ACE Robotics' ACE-CaP-0 Has AI Agents Write Reusable Robot Code, Reporting 92.1% Success&lt;/a&gt;&lt;/strong&gt;
-ACE-CaP-0 让 AI Agent 编写并冻结可复用的机器人控制代码（"代码即策略"），自测 240 次真机试验成功 221 次，成功率 92.1%。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JTm1tc3lMaEtOekdwN0EyUlRDRGdVU0F4NVpCSWRZNjk3NzZxbmQyb1hxQ19VWGx3SVRpUFJjeFk2ZndrOEkxS05xa24zUQ?oc=5"&gt;三轮真机测评，TARS战队以82.5分拿下蚂蚁灵波具身大模型挑战赛冠军 - AIBase&lt;/a&gt;&lt;/strong&gt;
-蚂蚁灵波具身大模型挑战赛经三轮真机测评收官，TARS 战队以 82.5 分夺冠，体现真机评测在具身模型选型中的权重上升。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.leiphone.com/category/ai/b2VJ0YUl2gN5nNie.html"&gt;李飞飞对话苏姿丰：AMD 收购后首次同台，CoRL 现场谈算力、机器人与「这个时代最大的失误」&lt;/a&gt;&lt;/strong&gt;
-李飞飞与苏姿丰在 CoRL 同台，讨论算力供给、机器人基础模型路线，并反思当前对空间智能投入不足的问题。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;🔥 开源项目&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;今日 GitHub Trending 由 coding-agent 工具链主导，覆盖浏览器调试、代码评审、工作流编排与技能评测。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/GoogleChrome/modern-web-guidance-src"&gt;GoogleChrome/modern-web-guidance-src&lt;/a&gt;&lt;/strong&gt;
-为编码 Agent 提供最新 Web 最佳实践的指导源，今日 +1219 stars，反映 Agent 前端知识更新的强需求。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/dream-num/univer"&gt;dream-num/univer&lt;/a&gt;&lt;/strong&gt;
-可扩展的开源 Office SDK，把编辑、计算、协作与文件处理能力嵌入产品供人和 AI Agent 使用，今日 +988 stars。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/backnotprop/plannotator"&gt;backnotprop/plannotator&lt;/a&gt;&lt;/strong&gt;
-面向 Agent 协作的工作台，支持规划、标注、代码评审与一键回传反馈，今日 +866 stars。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/ChromeDevTools/chrome-devtools-mcp"&gt;ChromeDevTools/chrome-devtools-mcp&lt;/a&gt;&lt;/strong&gt;
-官方将 Chrome DevTools 封装为 MCP 服务供编码 Agent 调用，今日 +717 stars，补齐 Agent 的浏览器调试闭环。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/tradermonty/claude-trading-skills"&gt;tradermonty/claude-trading-skills&lt;/a&gt;&lt;/strong&gt;
-面向股票投资者的 Claude Code 技能集，涵盖行情分析、技术图表、经济日历与选股器，今日 +706 stars。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/alibaba/open-code-review"&gt;alibaba/open-code-review&lt;/a&gt;&lt;/strong&gt;
-阿里开源的混合架构代码评审工具，确定性流水线加 LLM Agent，支持行级精确评论与多语言规则集，今日 +691 stars。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/Tencent/LoopForge"&gt;Tencent/LoopForge&lt;/a&gt;&lt;/strong&gt;
-自托管的编码 Agent 交付工作流，可编排 CodeBuddy、Codex 与 Claude Code 并设置人工审批门，今日 +423 stars。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/ag-ui-protocol/ag-ui"&gt;ag-ui-protocol/ag-ui&lt;/a&gt;&lt;/strong&gt;
-Agent-User Interaction 协议，把 Agent 能力接入前端应用，今日 +355 stars，推动 Agent 交互标准化。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/google-labs-code/stitch-skills"&gt;google-labs-code/stitch-skills&lt;/a&gt;&lt;/strong&gt;
-适配 Stitch MCP Server 的 Agent Skills 库，遵循 Agent Skills 开放标准以兼容多种编码 Agent，今日 +247 stars。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/NVIDIA/SkillEvaluator"&gt;NVIDIA/SkillEvaluator&lt;/a&gt;&lt;/strong&gt;
-多层级的 AI Agent 技能评测框架，含质量门、语义重叠检测与合成评测集生成，今日 +122 stars。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;📄 论文速递&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;今日 arXiv cs.RO 集中涌现 VLA 后训练、世界模型规划、长程导航与触觉数据规模化等方向的工作。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.17394"&gt;Agentic-Teacher：面向失败驱动 VLA 后训练的智能体数据引擎（Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training）&lt;/a&gt;&lt;/strong&gt;
-提出以 Agent 自动生成针对 VLA 模型弱点的示范数据，实现失败驱动的后训练闭环，提升预训练模型的实际操作能力。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.17442"&gt;与时间赛跑：教视觉语言导航模型做预算约束的目标搜索（Racing the Clock: Teaching VLNs Budget-Conditioned Object Search）&lt;/a&gt;&lt;/strong&gt;
-让视觉语言导航模型根据剩余时间预算调整搜索策略，在 30 秒与 10 分钟等不同约束下采取截然不同的探索行为。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.17529"&gt;面向视觉世界模型规划的潜在目标代价学习与扩展式课程（Learning Latent Goal Costs for Visual World-Model Planning with an Expanding Curriculum）&lt;/a&gt;&lt;/strong&gt;
-指出冻结视觉世界模型下 MSE 目标评分不足，提出学习潜在目标代价并配合扩展课程，改善图像目标规划效果。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.17549"&gt;Talk to Act：面向机器人人类意图抽取与动作规划的合成多轮对话基准（Talk to Act: A Synthetic Multi-Turn Dialogue Benchmark for Human Intent Extraction and Action Planning in Robotics）&lt;/a&gt;&lt;/strong&gt;
-构建合成多轮对话基准，系统评测机器人从自然语言交互中抽取人类意图并转化为动作计划的能力。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.17598"&gt;X-Nav 技术报告：人形机器人真实世界室内到室外长程导航（X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot）&lt;/a&gt;&lt;/strong&gt;
-针对单条指令跨越房间、门与道路的长程导航难题，给出人形机器人室内到室外的真实世界导航系统方案。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.17619"&gt;TouchTwin：通过真实-仿真-真实管线规模化人类触觉数据（TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real）&lt;/a&gt;&lt;/strong&gt;
-用 real-to-sim-to-real 管线将人类触觉示范在仿真中倍增，缓解灵巧操作中触觉数据稀缺问题。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.17631"&gt;预训练视觉表征在接触密集插入任务策略学习中的效用（On the Utility of Pre-Trained Visual Representations for Policy Learning of Contact-Rich Insertion Tasks）&lt;/a&gt;&lt;/strong&gt;
-系统评估预训练视觉表征对接触密集插入任务的价值，指出视觉模仿学习在数据效率与鲁棒性上的现实瓶颈。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.17658"&gt;模仿策略学到本体感知锚点：感知噪声的预测规律及其闭环代价（Imitation Policies Learn a Proprioceptive Anchor: A Predictive Law for Perception Noise and Its Closed Loop Cost）&lt;/a&gt;&lt;/strong&gt;
-揭示模仿策略在噪声物体位置训练下会学到"本体感知锚点"并系统性折扣噪声读数，给出噪声对闭环性能的预测规律。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.17660"&gt;EViDS：面向智能底盘开发的环境-车辆动力学一体化仿真平台（EViDS: An Environment--Vehicle Dynamics Integrated Simulation Platform for Intelligent Chassis Development）&lt;/a&gt;&lt;/strong&gt;
-构建融合环境与感知信息的高保真车辆动力学仿真平台，服务智能底盘的开发与验证。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.17720"&gt;Ego2Flow：评测自动驾驶对真实道路蒸馏地图的交通系统影响（Ego2Flow: Benchmarking the Traffic-System Impact of Autonomous Driving on Maps Distilled from Real-World Roads）&lt;/a&gt;&lt;/strong&gt;
-指出现有端到端自动驾驶评测只看自车安全与任务完成，提出基于真实道路蒸馏地图的交通系统级影响基准。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.17730"&gt;ERA：基于预测深度的抗误差自主物体导航（ERA: Error-Resistant Autonomous Object Navigation with Predicted Depth）&lt;/a&gt;&lt;/strong&gt;
-针对预测深度误差导致零样本物体导航失败的问题，提出抗误差的导航方法，提升无深度传感器条件下的鲁棒性。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.17775"&gt;超越预测增益：以 LASR 衡量世界模型中动作接地的潜在表征（Beyond Prediction Gain: LASR as a Metric for Action-Grounded Latents in World Models）&lt;/a&gt;&lt;/strong&gt;
-提出 LASR 指标衡量世界模型潜在表征是否真正编码动作信息，弥补仅用预测增益评估的盲区。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.17859"&gt;基于仿射场设计的全局驱动机器人集群逐智能体安全导航（Per-Agent-Safe Navigation of Globally Driven Robot Collectives via Affine Field Design）&lt;/a&gt;&lt;/strong&gt;
-通过仿射场设计协调集群运动与形变，在穿越受限环境时保证每个智能体的安全性。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.18003"&gt;通过身体对齐虚拟关节跨人形机器人复用运动训练配方（Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints）&lt;/a&gt;&lt;/strong&gt;
-提出身体对齐虚拟关节，使强化学习运动训练配方（奖励、架构、超参）可跨不同人形平台复用。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.18026"&gt;面向显式约束空间的安全感知机器人行为规划通用方法（A Generalizable Approach to Safety-Aware Robotic Behavior Planning with an Explicit Constraint Space）&lt;/a&gt;&lt;/strong&gt;
-利用显式约束空间增强 LLM/VLM 驱动的机器人行为规划安全性，提升跨任务泛化下的安全保证。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;</description>
-    </item>
-    <lastBuildDate>Wed, 16 Dec 2026 13:37:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:39:00 GMT</lastBuildDate>
   </channel>
 </rss>
