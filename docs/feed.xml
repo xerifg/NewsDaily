@@ -8,6 +8,147 @@
     <ttl>60</ttl>
     <atom:link href="https://xerifg.github.io/NewsDaily/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>AI·自动驾驶·机器人技术日报（2027-01-02）</title>
+      <link>https://xerifg.github.io/NewsDaily/2027-01-02.html</link>
+      <guid isPermaLink="true">https://xerifg.github.io/NewsDaily/2027-01-02.html</guid>
+      <pubDate>Sat, 02 Jan 2027 09:23:00 GMT</pubDate>
+      <description>&lt;h1&gt;AI·自动驾驶·机器人技术日报（2027-01-02）&lt;/h1&gt;
+&lt;blockquote&gt;
+&lt;p&gt;生成时间：2027-01-02 09:23 UTC&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;📅 2027-01-02 AI·自动驾驶·机器人技术日报&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;📋 日报内容摘要&lt;/strong&gt;
+1. 自动驾驶量产与测试双线推进：特斯拉在得州注册 Robotaxi 突破 3000 辆，奥迪获德国 L4 自动驾驶测试批准。
+2. 具身智能热度持续：人形机器人 2027 出货预测分歧巨大（高盛 15 万台 vs 美银 29 万台），Skild AI 通过 140 年自博弈让 S1 学会踢足球。
+3. 开源生态活跃：NVIDIA GPU UEFI 解锁工具单日涨 1564 star 登顶，MiniCPM-o、unsloth 等模型工具链持续升温。
+4. 论文聚焦智能体安全与自主科研：LLM 隐蔽群体条件行为、策略自适应护栏、可验证自主实验与递归自我改进训练修复成为热点。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;🤖 AI 大模型&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;📰 新闻资讯&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/"&gt;Doing more with less in the age of AI&lt;/a&gt;&lt;/strong&gt;
+探讨在 AI 时代如何以更少资源做更多事，反思工程效率与工具选择。
+2. &lt;strong&gt;&lt;a href="https://mectors.medium.com/stop-building-ai-chatbots-start-building-ai-native-businesses-2acbb028bc9f"&gt;An AI-native business stack with Rust, WASM and deterministic workflows&lt;/a&gt;&lt;/strong&gt;
+主张跳出聊天机器人思路，用 Rust、WASM 与确定性工作流构建 AI 原生业务栈。
+3. &lt;strong&gt;&lt;a href="https://github.com/veracust-HQ/sieveroute"&gt;Show HN: SieveRoute – Deterministic LLM eval (SQLite WASM) and cascade router&lt;/a&gt;&lt;/strong&gt;
+开源确定性 LLM 评测（基于 SQLite WASM）与级联路由工具，面向成本与质量平衡。
+4. &lt;strong&gt;&lt;a href="https://openagentforum.com/"&gt;OpenAgentForum: Open coordination protocol for AI agents&lt;/a&gt;&lt;/strong&gt;
+提出面向 AI 智能体的开放协调协议，探索多智能体协作的标准化接口。
+5. &lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=4f1M99meWOo"&gt;Why China Thinks Silicon Valley Got AI Backwards [video]&lt;/a&gt;&lt;/strong&gt;
+视频讨论中国视角下硅谷 AI 发展路径的偏差与不同技术哲学。
+6. &lt;strong&gt;&lt;a href="https://clarity.medgan.ai"&gt;Clarity: Customers leave voice feedback by QR code, sorted by AI&lt;/a&gt;&lt;/strong&gt;
+通过二维码收集客户语音反馈并用 AI 自动分类整理的产品。
+7. &lt;strong&gt;&lt;a href="https://snaipr.com/"&gt;Show HN: Snaipr – trying to bring some order to LLM research&lt;/a&gt;&lt;/strong&gt;
+尝试为 LLM 研究文献提供主题化整体视图的检索工具。
+8. &lt;strong&gt;&lt;a href="https://matthewbutterick.com/chron/domination.html"&gt;Domination: A contrarian view of AI risk&lt;/a&gt;&lt;/strong&gt;
+对主流 AI 风险叙事提出反直觉观点，讨论支配与权力视角下的风险。
+9. &lt;strong&gt;&lt;a href="https://muse.ai/join"&gt;Conheça o Muse AI – Seu agente pessoal de inteligência artificial&lt;/a&gt;&lt;/strong&gt;
+Muse AI 推出个人 AI 智能体产品并开放加入。
+10. &lt;strong&gt;&lt;a href="https://orangestudiogo.pages.dev/petcall"&gt;Show HN: PetCall – Turn a spare iPad/phone into an on-device AI pet monitor&lt;/a&gt;&lt;/strong&gt;
+将闲置 iPad/手机变为端侧 AI 宠物监控设备的开源小工具。
+11. &lt;strong&gt;&lt;a href="https://github.com/RANJITHROSAN17/Quasnooze"&gt;Show HN: Quasnooze is a local-first AI assistant that verifies its actions&lt;/a&gt;&lt;/strong&gt;
+本地优先、可验证自身动作的 AI 助手项目。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;🧠 算法技术方案&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://simonwillison.net/2027/Jan/2/trivial/"&gt;No more trivial problems&lt;/a&gt;&lt;/strong&gt;
+Simon Willison 反思 AI 编程时代“trivial/non-trivial”问题划分的失效与工程含义。
+2. &lt;strong&gt;&lt;a href="https://hookrace.net/blog/ask-llm-compression-algorithm/"&gt;Ask an LLM to Create a Compression Algorithm&lt;/a&gt;&lt;/strong&gt;
+实验让 LLM 设计压缩算法，观察其在算法创新任务上的能力边界。
+3. &lt;strong&gt;&lt;a href="https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756"&gt;My AI Predictions for 2027&lt;/a&gt;&lt;/strong&gt;
+Sebastian Raschka 对 2027 年 AI 技术走向的年度预测与判断。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;🚗 自动驾驶&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;📰 新闻资讯&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1KTXEtZ3NDUzJZUjRYUTZJNDI4SzhoQ0ZNWnRncGpwcmlQc2VVRnhadXU4R0FMcnhCTXlnTDQ2RXlBWmp4Q3dBWkRWZGNZcDEtN3FaLVEzZ0I3M09ya25obzJqOE56OFl4S0Rr?oc=5"&gt;Tesla Surpasses 3,000 Registered Robotaxis in Texas to End 2026&lt;/a&gt;&lt;/strong&gt;
+特斯拉在得州注册的 Robotaxi 数量突破 3000 辆，标志其无人出租车规模化落地提速。
+2. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMUMza0c4Rkh1ZDVVVlZzZzNObkJLYmMzZ1NTZDkydGEtMVNFNWx4YVJlclJxMy10aE5yV3hPRC05ZzBZTG5PZ0N2NEhfNDZQRHRSc1BVcGh3a01DbXZnSWhHZEgyWGQ1Tjl4NXNQVGt6SEJMSXBnNm9rbjRBb243NVg4cWtuTF9KS0w2bFBybW14cjFWa0xqRGVsR3BVXzh0LWx0eS1kTnhDZURhdmVNNWFGaEgtbGxV?oc=5"&gt;Audi Level 4 Autonomous Driving Tests Approved in Germany&lt;/a&gt;&lt;/strong&gt;
+奥迪获德国批准开展 L4 自动驾驶道路测试，欧洲高阶自动驾驶监管再进一步。
+3. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMickFVX3lxTE9CVnBmdmlyTS1SVnF5cGhTQXV1TjloaldhODZpNEZzM2hwZHNxSXhnSlA2X3hyWXRLM25YbGU2Y1ZDTXk0Wl9hY212OGQzS1JSajNydFRJUlI0T1JrcHU3Uk5tWTg2R0pzWG82MHRxMEo2UQ?oc=5"&gt;Audi Has Approval To Start Level 4 Testing In Germany&lt;/a&gt;&lt;/strong&gt;
+CarScoops 报道奥迪 L4 测试获批细节，强调其测试范围与合规要求。
+4. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcS1rOVpCSXZVSDAxX3lmU2lkdHpWQ2hEX2xDUTlldDIzc3hoeGJodTY2VmhaQVBPeGdlWlFyMnBNc05sU3QtVmJGeml5bk5SQ3VuaGs3TTdxWEJvdEo4azA1c2Y5MFRUQU5TRmVDSS1OSDR5OS0xUThEeDRqOHl4Y203UC1tMGFOQkVMdWU0bUVjYlJOWEZMYjBHSTg0M2w1WHdnNEJHZEI?oc=5"&gt;Autonomous Vehicles Use Lidar Sensors to Navigate Large Car Manufacturing Plant&lt;/a&gt;&lt;/strong&gt;
+激光雷达驱动的自主车辆在大型整车制造厂内实现物料与产线导航。
+5. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbG9yVUpINXBRVHJqNk1fUlEzTkNMcTBGTVI0LTZ5X2tYZnNIWDdOS2VsYzNnT2ZvRGt1LVc2LTBhV3RpMHdEYTRSeXJ0WDgzeWtvdGdTMjNHRk10c19wVzNXSXU2R1pYaWhIVTBRTU45UUpzVUhuQ2pNcWpXUEZ5RWI5d3l4YmwyQ2hFV1V4cUl5TUF4YXJQNHdPeHMwYVhEOVV3eEdQdXpRX2hiRjEtRmljNTJrMVpDakJ2YmNyNXpFUTBnQXM1RF9wcEpES2FzNzZ4cjViaTlNaDYtTXByLW5B?oc=5"&gt;This Fund Manager Says UBER, LYFT Are Being ‘Disrupted’ Amid Rise In Autonomous Driving&lt;/a&gt;&lt;/strong&gt;
+基金经理认为自动驾驶崛起正对 Uber、Lyft 的网约车模式形成颠覆压力。
+6. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbWFrdDNaNVZVYXMyU05vdGhZOHJXeFVfcVN2SUZGLU5NcnVCb3A2ZTR0Y0pyc1p1bjNfdW9VLS1jdXFORXVQcW0tVjNBQmZ4d2l3ZjVqU1FSeEtVb0Q5azBFb2t3MU5YRGFPR1VHczBsMFhqR2lqYTNMLUdHSm1zdFdYeVN5QnBuTDlnTXh6cWFMOWIwUDJkcGJVTWFtYnVjd2ZwYWc3RFVpWDlLQmVoUHNybUZpaGh1anhXcUJNakl1Zk9wenViT2JKZ1VZdUVXcERTcE9DdTdLSDV6VFBR?oc=5"&gt;Is a $29,990 Cybercab a Better Investment Than $29,990 of Tesla Stock?&lt;/a&gt;&lt;/strong&gt;
+讨论 2.999 万美元 Cybercab 与等值特斯拉股票的投资价值对比。
+7. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcW1MYVlPR210UVJFc2NMU2Z3UU5ialRjWW1mUHVtUEJMT1BHb05PN1lqQThYRXNKSjZ6Q2hSeWtIZnBYODE1aXRtcVMzLU1UczdIX093NkVGcmlQeGVYeVJoZkJzY3Vla3NLSXhSNVNsZGxFOFhSZ0pobXZmRDJQY2V1YjNVN3dmUDNVd1o5VmpvVFVSZVdONm5kUjJqUW5hMm5mRC15MmtNb0NIZ0JwQjBVZlRNbURDX0xxQ2oyVzZlUQ?oc=5"&gt;10 Best Electric and Autonomous Driving Stocks to Buy According to Hedge Funds&lt;/a&gt;&lt;/strong&gt;
+对冲基金持仓视角下的电动与自动驾驶概念股榜单。
+8. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPTmhVQkVNTHNBSVh0ZW5JMWpaNFNsY3AwUXdTeHhWSUxIOGVTTG5QRDdSXzZpQU15YVA1TTFJd1FKcXFMLXBuRUhwMktGODAxTE9UaTdFeU9QTEdaaGRCYjQzRjY4TjdrbzlwZ3dHQVdqMHY5TUlVVldUbk5uRlhPcnZiTm1vQQ?oc=5"&gt;Forget Humanoids. The Real Robot Revolution Is 52 Tons of Construction Muscle.&lt;/a&gt;&lt;/strong&gt;
+WSJ 指出重型工程机械自动化才是机器人革命的现实主战场。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;🦾 机器人与具身智能&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;📰 新闻资讯&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9uX2gxN1QtTmctUEM5aGdEQmNNQTdzUHB6T2lZU2NkWGxFNmN0dDdnRGp6YVQtWnF4MVlBaDhSOWYyaXBsQzZHSWVwSkF2SUhQcWpVX3JxdnQyMjFDZFVCbS1MNFN2ODl5RkJoSXI2X1JaWHJZUVE?oc=5"&gt;2027 Humanoid Robot Shipment Forecasts Diverge Sharply: Goldman Sachs Calls for 150,000 Units, Bank of America 290,000, SA Cuts to 90,000&lt;/a&gt;&lt;/strong&gt;
+机构对人形机器人 2027 出货量预测分歧显著，高盛 15 万台、美银 29 万台、SA 下调至 9 万台。
+2. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVjJoNWJWNXZlOW9PTkx5NUVnRXhYclpSdktJLUhPb1NWR0o2bXJGRnhOMUFwMDE3YnVyenJPNHNYcFVVeDRLenR0TnlQeWs2cU9WbW44QzZTSzF6emxlUlZfZ2RrNGpTc3pkQ29LZEc2OUJLZ3AwYlZhUzJSWWQ5eThfUHFPSVVMTEY4TlN0TFBMYWtmeG9sZ1hUSlBNSVJRdERpT3p0b0pUS2J5dmJZNnJLckJEWThOWU5mSjROSFNLcmVnTlNVRVFZZ2psVVc0?oc=5"&gt;China’s robotics industry eyes its ‘ChatGPT moment’ as AI advances accelerate&lt;/a&gt;&lt;/strong&gt;
+南华早报报道中国机器人产业在 AI 加速下期待自己的“ChatGPT 时刻”。
+3. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxQY0JlTGUwTkdrSzVySFRydFUtNkphTURmTmZIRG9tM1dzaEhZaER0djdjR280TmJTTVZnQkRmX0dYWDNWazdrOHYxMzdZZkh1STd4elpoS004QlUzYlBfN2EtNjNBejRLdFdTSXBiemR2dVFHSXpURGxqYlJOck1DRGdQZElMZTZNaTl5ZFF0UQ?oc=5"&gt;Skild AI's S1 robot learns soccer via 140 years of self-play&lt;/a&gt;&lt;/strong&gt;
+Skild AI 的 S1 机器人通过相当于 140 年的自博弈训练学会踢足球，展示大规模仿真自博弈能力。
+4. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPOVRaMm9qSXZNRmctbFlEQ0RUWWRfdFpJOG1hMFVaQ1h5eGg0R21EQVUyb1JJUEpUcVdtOU0yTDBvc181OU1KaTNtUEtpMGFaTjBRenJxOFBSYjBnMTRLbWo5UXpscVlGT0xKV2xkRHFoZXpKdjNRSHl6N01CcWdKcFpBNW9LSGVfUTE1OFlobWpzREJ2YmMzM3hpMlcxRXM?oc=5"&gt;Torso 4 humanoid robot puts fluid-driven artificial muscles to work&lt;/a&gt;&lt;/strong&gt;
+Torso 4 人形机器人采用流体驱动人工肌肉，探索仿生驱动路线。
+5. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxOblh6MWpkM2FGSS0wZldEQUNsOHpCUnRZU2NoQ0FiWS05LVdmdEFXMnZpbTN6cXhUM01ub2EwOUIzRFdRclptUHA4WEstOUJZdi1FN1Q0eUxLU2k4LUxPdzJwY0FtaFdvT0F5VnNFblZDYWF2WHVCRlhVVkwwSEtVQkxJaHNTQzVjdDFudHIxTTlyMVc3RVRYQ2dfRWxBUzAtTGRKdWY4TUY1Q2FFaHpRcllWUlRPUjhaM0lMU240MnBQZ3JScEI0LQ?oc=5"&gt;Tesla Optimus Gen 3 humanoid wants you to believe it's doing everything on its own this time&lt;/a&gt;&lt;/strong&gt;
+特斯拉 Optimus Gen 3 宣传其自主完成动作，但外界对其自主性仍存疑问。
+6. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxOODhCVU1TeVUxNEFJRjJrSkhXalFCWHhzUGlkbF9QcEhraC04a2hOMUd5NFBObW4tVmYtWTl5NkdzbC1sdzhxZmRSY3JudXZrSU9QR1lSVlJ2cUZ6Szd1UHBYcGRxV3RNWTc3YkRHQ2NpOU1JNE9VQUZMOWdZcmJJcFNsWVA2TGlNdGFGZS1DTFBfLXc4NW1j?oc=5"&gt;Tesla Optimus Costume Claim: 1 Reply, 0 New Evidence&lt;/a&gt;&lt;/strong&gt;
+针对 Optimus 穿“服装”质疑的回应缺乏新证据，引发对其演示真实性的讨论。
+7. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxQdTBlRnM4U3RVUzBkejl0NFpVNUJ4ZHZSSVp0OWNqOWUwU1B5ak5nNXFCVXJMTzhjU0gtTUZlaWlDd0hiakJDZlpQTFdmY2RUdXdfQ1BkSEZ1bnRKTl9BZUc4Q1E2T2NTRFlYeU42dm16eldtclBqX1A5RmVSRzNsUnlJRQ?oc=5"&gt;6 Robotics SPAC Mergers Close, Most Since 2021’s 18&lt;/a&gt;&lt;/strong&gt;
+2026 年有 6 起机器人 SPAC 合并完成，为 2021 年以来最多，资本通道回暖。
+8. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQeldCQk5CcDM1TXdwNVNyeDREQVpCX1laRUt6c1BtcDhaWEtya3p5SFdYNWVrZ21fUzdOS2NYV2g1eWJHeDJtZ1lVWk5EY1RaakcxNkdUamp4UHBHYU9ObHRnSW1WX2lva1VCVnZHdUZabWFmRm1DanlXNDJOQ1JOYTdncTd1V0pSMW9XMnY1U0RmcC1XVTNhOUpfUkZlWUJ5a1kwRDQ5YVoyWHNhN0JUdGw1WlZrUENDLWc?oc=5"&gt;Expert AI Forecasts For 2027: Office Automation Ahead&lt;/a&gt;&lt;/strong&gt;
+专家预测 2027 年办公自动化将成 AI 落地重点方向。
+9. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxORE9UNUdzdzBfUWpoU0dNeDNXZ1FJNTF5VDZLWWN6T3pUdWFvX05LdjRaSHVXMWdScHhlSVZUd2x6dmFSVkNTVDNSdUVmMlloTGpiRzlhTnpXZUM0V0FmeThKdmc4RkNDNHdMc2VEZHo5UFBSS0JqNVYtSEJFNFk5MzhzeG1VNVU4N2tNMjdHQQ?oc=5"&gt;MIT's 12 AI Predictions 2027: Mob Boss, Robot Kill&lt;/a&gt;&lt;/strong&gt;
+MIT 发布 2027 年 12 项 AI 预测，涵盖智能体风险与机器人安全等议题。
+10. &lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbnNPc2lFdHdEU2dNOXlsYlUxTmVYSDJZaTlBUXpMcnBvMkZ0ZTl0ZDREQUY0aFNmMW93X0dtVjZ2emlTaXFSdGQzWlRtLWJDdlA1UkVhN1ctS0t5bHEzTENqeXN1c3Y1S0M5Qk8tSkRRYklLdEdxQjh1QUxmdUZia2kwT3MzSFZkeVQ5eGZGNzBmMktiX3VJTjlMdGhOOU9VLUYyaUl6Y0NVQQ?oc=5"&gt;AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions&lt;/a&gt;&lt;/strong&gt;
+卫报盘点 2027 年最令人担忧的科技预测，包括 AI 犯罪与机器人致死风险。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;🔥 开源项目&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://github.com/physicsdolphin/nv-uefi-unlocker"&gt;physicsdolphin/nv-uefi-unlocker&lt;/a&gt;&lt;/strong&gt;
+用 Rust 编写的 UEFI 预驱动 NVIDIA GPU 解锁工具（支持 SS+ReBAR+GPC/TPC 等），今日暴涨 1564 star，硬核系统级工具引发广泛关注。
+2. &lt;strong&gt;&lt;a href="https://github.com/mattpocock/skills"&gt;mattpocock/skills&lt;/a&gt;&lt;/strong&gt;
+面向真实工程师的 AI 智能体技能集合，直接来自作者的 .agents 目录，今日 +1051 star。
+3. &lt;strong&gt;&lt;a href="https://github.com/firecrawl/firecrawl"&gt;firecrawl/firecrawl&lt;/a&gt;&lt;/strong&gt;
+为智能体提供网页与知识库连接的知识基础设施，今日 +909 star，持续受智能体开发者追捧。
+4. &lt;strong&gt;&lt;a href="https://github.com/soxoj/maigret"&gt;soxoj/maigret&lt;/a&gt;&lt;/strong&gt;
+通过用户名在 3 万个网站收集个人档案的开源情报工具，今日 +684 star。
+5. &lt;strong&gt;&lt;a href="https://github.com/KeygraphHQ/shannon"&gt;KeygraphHQ/shannon&lt;/a&gt;&lt;/strong&gt;
+面向 Web 应用与 API 的 AI 渗透测试工具，可分析源码并执行真实漏洞利用，今日 +444 star。
+6. &lt;strong&gt;&lt;a href="https://github.com/DavidHDev/react-bits"&gt;DavidHDev/react-bits&lt;/a&gt;&lt;/strong&gt;
+大型开源 React/Next.js 动画交互组件库，兼顾人类与 AI 智能体使用，今日 +397 star。
+7. &lt;strong&gt;&lt;a href="https://github.com/OpenBMB/MiniCPM-o"&gt;OpenBMB/MiniCPM-o&lt;/a&gt;&lt;/strong&gt;
+支持看、听、说并边思考边行动的多模态模型项目，今日 +362 star。
+8. &lt;strong&gt;&lt;a href="https://github.com/hatchet-dev/hatchet"&gt;hatchet-dev/hatchet&lt;/a&gt;&lt;/strong&gt;
+面向后台任务、AI 智能体与持久化工作流的编排引擎，今日 +309 star。
+9. &lt;strong&gt;&lt;a href="https://github.com/unslothai/unsloth"&gt;unslothai/unsloth&lt;/a&gt;&lt;/strong&gt;
+本地运行与训练 LLM 及扩散模型的工具，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1 等，今日 +200 star。
+10. &lt;strong&gt;&lt;a href="https://github.com/huggingface/speech-to-speech"&gt;huggingface/speech-to-speech&lt;/a&gt;&lt;/strong&gt;
+用开源模型构建语音智能体的工具链，今日 +195 star。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;📄 论文速递&lt;/strong&gt;
+1. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.49353"&gt;发现 LLM 中的隐蔽群体条件行为（Discovering Covert Group-Conditional Behavior in LLMs）&lt;/a&gt;&lt;/strong&gt;
+研究 LLM 可能针对特定群体实施隐蔽操纵行为，提出检测群体条件性偏差的方法。
+2. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.49801"&gt;专家任务教会 Inkling 什么：面向专业工作的强化学习（What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work）&lt;/a&gt;&lt;/strong&gt;
+探索用强化学习让模型掌握专业工作中依赖隐含细节的决策能力。
+3. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.49854"&gt;SingGuard-RSI：带协同演化护栏的统一策略自适应决策护栏（SingGuard-RSI: A Unified Policy-Adaptive Decision Guardrail with Co-Evolving Harness）&lt;/a&gt;&lt;/strong&gt;
+提出可随策略演化的统一决策护栏，适配多安全策略下的智能体交互。
+4. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.49951"&gt;DChord：面向结构化生成的模式感知投机解码（DChord: Schema-Aware Speculative Decoding for Structured Generation）&lt;/a&gt;&lt;/strong&gt;
+针对结构化生成提出模式感知投机解码，加速智能体工具调用与信息抽取。
+5. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.50156"&gt;GROVE：引导自主科学问题求解的多样探索（GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving）&lt;/a&gt;&lt;/strong&gt;
+为自主科研智能体设计多样探索引导机制，提升复杂科学任务求解效率。
+6. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.50332"&gt;本体世界模型（Ontology World Models）&lt;/a&gt;&lt;/strong&gt;
+提出本体世界模型以增强 LLM 智能体在外部环境中的可靠推理与执行。
+7. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.50691"&gt;跨虚拟与物理实验室的可验证自主实验（Verifiable autonomous experimentation across virtual and physical laboratories）&lt;/a&gt;&lt;/strong&gt;
+让科学智能体的仿真实验决策能在真实仪器测量中得到验证。
+8. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.50976"&gt;Robust-RSI：递归自我改进自主模型训练中的故障修复（Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement）&lt;/a&gt;&lt;/strong&gt;
+针对自主训练流水线中的故障提出修复机制，支撑递归自我改进。
+9. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.51061"&gt;基于智能体群与下一帧预测的物理仿真器演化（Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms）&lt;/a&gt;&lt;/strong&gt;
+用智能体群结合下一帧预测演化可解释物理仿真器，模拟科学方法迭代。
+10. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.49213"&gt;具身智能体能立即行动吗？AuthActBench：视觉不确定性下授权感知动作的诊断基准（Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty）&lt;/a&gt;&lt;/strong&gt;
+提出诊断基准，评估具身智能体在视觉不确定下依据授权做决策的能力。
+11. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.49308"&gt;OpenLAM：面向世界建模与机器人控制的潜在动作基础模型（OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control）&lt;/a&gt;&lt;/strong&gt;
+从视频帧间视觉变化推断潜在动作，实现无标注视频驱动的机器人学习。
+12. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.49345"&gt;自批评强化学习：学会批评可迁移到生成（Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation）&lt;/a&gt;&lt;/strong&gt;
+提出自批评强化学习，减少对外部教师与奖励模型的依赖。
+13. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.49521"&gt;运动中的推理：LLM 引导驾驶中断恢复的假设-证据-决策框架（Reasoning in Motion: A Hypothesis-Evidence-Decision Harness for LLM-Guided Recovery from Driving Disruptions）&lt;/a&gt;&lt;/strong&gt;
+用 LLM 构建假设-证据-决策框架，帮助自动驾驶车辆从事故、施工等交通中断中恢复。
+14. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.49737"&gt;面向长时程目标条件 RL 的中间目标知情评分器（Intermediate-Goal-Informed Scorer for Long-Horizon Goal-Conditioned RL）&lt;/a&gt;&lt;/strong&gt;
+通过中间目标信息评分器提升长时程目标条件强化学习的动作判别能力。
+15. &lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.49958"&gt;RePT：面向多智能体交通仿真的重定向后训练（RePT: Re-targeted Post-Training for Multi-Agent Traffic Simulation）&lt;/a&gt;&lt;/strong&gt;
+提出重定向后训练方法，修复闭环交通仿真智能体的模仿学习缺陷。&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>AI·自动驾驶·机器人技术日报（2027-01-01）</title>
       <link>https://xerifg.github.io/NewsDaily/2027-01-01.html</link>
       <guid isPermaLink="true">https://xerifg.github.io/NewsDaily/2027-01-01.html</guid>
@@ -7527,322 +7668,6 @@ e-con Systems 推出 Darsi Ultra 边缘 AI 计算平台，面向实时 AI 视觉
 &lt;/li&gt;
 &lt;/ol&gt;</description>
     </item>
-    <item>
-      <title>AI·自动驾驶·机器人技术日报（2026-12-03）</title>
-      <link>https://xerifg.github.io/NewsDaily/2026-12-03.html</link>
-      <guid isPermaLink="true">https://xerifg.github.io/NewsDaily/2026-12-03.html</guid>
-      <pubDate>Thu, 03 Dec 2026 00:45:00 GMT</pubDate>
-      <description>&lt;h1&gt;AI·自动驾驶·机器人技术日报（2026-12-03）&lt;/h1&gt;
-&lt;blockquote&gt;
-&lt;p&gt;生成时间：2026-12-03 00:45 UTC&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;📅 2026-12-03 AI·自动驾驶·机器人技术日报&lt;/strong&gt;&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;📋 日报内容摘要&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate 实时语音模型，响应延迟降至 0.39 秒，语音交互进入"抢话"时代。&lt;/li&gt;
-&lt;li&gt;Robotaxi 全球加速落地：Zoox 覆盖旧金山近全城、Motional 在拉斯维加斯 Uber 平台实现完全无人驾驶、特斯拉 Robotaxi 累计自动驾驶里程破 1000 万英里。&lt;/li&gt;
-&lt;li&gt;人形机器人密集亮相：三星预告可自主换电的人形机器人，小鹏宣布 2027 年量产销售人形机器人，但 Enchanted Tools 进入清算程序显示行业分化。&lt;/li&gt;
-&lt;li&gt;开源侧 Claude Code 技能生态爆发（Claude-BugHunter 单日 +1595 stars），论文侧 VLA 适配、触觉操作与世界模型规划成为当日 arXiv cs.RO 主线。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;🤖 AI 大模型&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;今日大模型板块以 Google 实时语音模型发布为最大焦点，同时围绕 AI 能耗、安全与监管的讨论持续升温。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;📰 新闻资讯&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/"&gt;New Human Rights Complaint Targets OpenAI’s Emissions&lt;/a&gt;&lt;/strong&gt;
-   一份提交至联合国的投诉估算，到 2030 年 OpenAI 的碳排放可能相当于一个中等国家水平，AI 能耗问题被正式纳入人权议题框架。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed"&gt;Google Meet's new 'Capturing' badge shows a call is being recorded&lt;/a&gt;&lt;/strong&gt;
-   Google Meet 新增醒目的"Capturing"标识，在录制或转写功能启用时向所有参会者明示，强化会议隐私透明度。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"&gt;'What Matters Is Doing It': US Department of Energy's Darío Gil and NVIDIA's Ian Buck on Genesis Mission's First Year&lt;/a&gt;&lt;/strong&gt;
-   美国能源部 Genesis Mission 启动一年即从行政令落地为数百个项目，覆盖聚变能源到关键材料，NVIDIA 深度参与算力支撑。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"&gt;Bernie Sanders declares AI a 'national emergency' and calls upon Congress to 'prevent a catastrophe for humanity'&lt;/a&gt;&lt;/strong&gt;
-   参议员桑德斯在黄仁勋赴国会作证之际将 AI 定性为"国家紧急状态"，呼吁国会立法防范风险，AI 监管政治压力升级。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/"&gt;Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake&lt;/a&gt;&lt;/strong&gt;
-   知名黑客 George Hotz 公开承认 Astra 6.2、Gemini Neon 等模型写代码已强于自己，与其半年前"编码智能体是昂贵错误"的判断形成鲜明反转。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://openai.com/index/the-demand-for-frontier-intelligence"&gt;The demand for frontier intelligence&lt;/a&gt;&lt;/strong&gt;
-   OpenAI 经济研究团队分析企业侧对前沿推理模型的使用增长，并揭示不同岗位与能力维度上的使用差异。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://openai.com/business/customer-stories/leave-a-nest"&gt;How Leave a Nest's CIO caught an outdated slide with his dot&lt;/a&gt;&lt;/strong&gt;
-   Leave a Nest CIO 分享其"dot"设备如何在研讨会前发现过期幻灯片，并在 Slack 中辅助处理 IT 请求的企业应用案例。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"&gt;Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate&lt;/a&gt;&lt;/strong&gt;
-   Google 推出两款实时音频模型，Gemini 4 Live 响应仅需 0.39 秒，比上一代快三倍以上，并同步上线实时翻译能力。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/"&gt;Don't Panic: AI Is Still Too Lazy to Improve Itself (For Now)&lt;/a&gt;&lt;/strong&gt;
-   一项新基准测试揭示当前最先进模型在自我改进能力上的意外短板，"递归自我提升"叙事暂时缺乏实证支撑。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"&gt;Perplexity caught an autonomous AI hacker trying to steal tokens&lt;/a&gt;&lt;/strong&gt;
-    Perplexity 捕获一次自主 AI 黑客攻击，攻击者使用开源框架 Cairn（类似流行的 Artex 工具）试图窃取 token，AI 攻防对抗进入自动化阶段。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"&gt;Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost&lt;/a&gt;&lt;/strong&gt;
-   Ars Technica 报道 Google 语音模型终于迎来 Gemini 4 代际升级，速度提升是本次更新的核心卖点。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;&lt;strong&gt;🧠 算法技术方案&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/2/datasette-charts/"&gt;Datasette Charts: Datasette Advent Day 2&lt;/a&gt;&lt;/strong&gt;
-   Datasette 全新插件可根据数据结构自动推荐图表类型，作者附有视频演示，降低数据探索的可视化门槛。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/2/datasette/"&gt;datasette 1.0a47&lt;/a&gt;&lt;/strong&gt;
-   Datasette 新 alpha 版本在表页面中以多对多同样的方式呈现传入的多对一行，并带来多项数据关系展示改进。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model"&gt;Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions&lt;/a&gt;&lt;/strong&gt;
-   Interconnects 月度播客讨论 Amazon Ergo 开放模型、中美模型差距、地缘政治升温以及对 2027 年递归自我改进的预测。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"&gt;Google says its new Gemini 4 voice model is faster — and can speak before you do&lt;/a&gt;&lt;/strong&gt;
-   Gemini 4 Live 响应速度提升三倍，官方称其甚至能在用户说完之前开始回应，语音交互的实时性边界被进一步压缩。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;🚗 自动驾驶&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Robotaxi 是今日绝对主线：中美之外韩国加速追赶，Zoox、Motional、特斯拉三线并进，同时传统车企在 FSD 路线上加码。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;📰 新闻资讯&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNenMzdFZfd3paU29peFNTUjd3bmhzLWU5RERBd0VWV3BYcVNwbGQ3VVI3b3lPNGZHMGE5WUt6T3hoenFEWGRmVGdBank0eDM5eXM4b29nemFtZkRkRXR1Z0l5YjZZcEl2MVc1ZVM3VVp6ZFh3QUZjZ3JVWl9sQXl3OTkwak00ZEJQSHB4Y3hnd2Q0M2VuSWF2edIBngFBVV95cUxOM3k4RVVjc08xdG9nQzVzazM2a2VUMmJ6cEIxbzV4bXVaUzhpQTV2ODl3MFhaRVMxQ2IxUk5Td0VENUkyaXNWTU9uOUphZ1VZd0ZDUUFMc0xpSVA3V0h2d3RXWEI2clY3TlZsUVlOaTdWRzUzQ0NDdUhpcWZKMUxRd3YzX2lTT1ZJbktQTk1IcVR4T3dyVUcwRVd1b2NVdw?oc=5"&gt;South Korea boosts EV support as domestic market share falls&lt;/a&gt;&lt;/strong&gt;
-   韩国在国内电动车市场份额下滑背景下加大 EV 支持力度，为自动驾驶与电动化产业链提供政策托底。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNkI0d1Q3alFZYi1SZ09hLVc2QUMtQkpTMkQtdHVxUjdFZDFSVGItY016cHVDQ0dGT2NqcTUtcWpuZ0lXa0N4dnIwVTlhVy05RkZMbkZEdjZDSXBuMEE2SmxzYXpXNWVZVVlfMDVfc2o4THl3MEV0UFJNcFhfZ3lCeGl3WXZHVU9HQmxadEQzaDRJczdlSUx2Qzlrc2ZiSDlQajd0UGpYWEtWd0h3RlhaT0k4UEhBU19KMkYzOVNNNFRjRXg2cnZfR2Y0Y3pMczdsaFE?oc=5"&gt;Amazon-owned Zoox expands San Francisco robotaxi coverage nearly citywide, runs until 2 a.m.&lt;/a&gt;&lt;/strong&gt;
-   Zoox 将旧金山 Robotaxi 服务扩展至近全城，运营时间延长至凌晨 2 点，商业化运营密度显著提升。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPWS0yNDJoWFdMSThjMHNBOXh5VjExeXJFYUJNQ3hGTENDWkxWb1lUaTZUR2FIS2pfby1jeF8tVUNwSy05X3VlOXJUTzI2czk4c3dfSEdMdkJVWVhOQnoyeGRsLUZ4ZmVWYV9mT1lobWp1dmVWZm1haGtRRkxIalN1Q1ByTXczdExnaUdHLXE0WGFqQThWOXlQenlONFNfSzE4RGpsMg?oc=5"&gt;As Robotaxis Spread Across America and China, South Korea Plays Catch-Up&lt;/a&gt;&lt;/strong&gt;
-   在中美 Robotaxi 快速铺开的背景下，韩国被定位为追赶者，本土产业与政策配套面临补课压力。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1KMzN2ZjZDNkpFS29OXzhUN3daQWE3M0hrSzhUTGRXa0Y1TGJEM0JodzVFYU5RRkRIclB2RVJnWE4tYVlRVllpa2Z4OG5VVFEzMlFDbDIxTkZ5WEF5MERSeEdlaWQ5UDk3cHlKNnlvc3k5NVdU?oc=5"&gt;Tesla Robotaxis Have Surpassed 10 Million Autonomous Miles&lt;/a&gt;&lt;/strong&gt;
-   特斯拉 Robotaxi 累计自动驾驶里程突破 1000 万英里，为纯视觉端到端路线的规模化验证提供关键数据支撑。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5fXzNIRWxRT05nSGxDeHFiRDl6S1hzdkVUUVE0V182VTlLdjR4SDhUaHJPX0dFQ0pJTVZLYW9YZHlHTUdGUUZ5TlM5U1k1MHYxM1FwUzl6WUI5WjNqMlNmNmt0Rjh6aEVSMHhiVmpR?oc=5"&gt;Tesla's Autonomous Driving Shocks the World: Hyundai Motor's Strategy for a Real Turnaround Amid Fears of Falling 10 Years Behind&lt;/a&gt;&lt;/strong&gt;
-   韩媒担忧现代汽车在自动驾驶上落后十年，报道梳理其以合作与量产节奏为核心的追赶战略。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcXpWcTRSbVEtd1U2cHdWbXhLVFBvZThoRzBpcWNWVmdPb2dETVRJWDNLSjFERUxsQmtjN1NGNTlyODh6T2Y5MDc0N095Zm50MlVHanE0NzlweGlXLTBvcnZIa3lnZXVQY2luSkpvWWZLWTBrNDZueWVMaTZ0WUFYOExRVTFFSmhWS1hN?oc=5"&gt;Hyundai's Robotaxi Service Is Now Fully Driverless: How To Get A Ride&lt;/a&gt;&lt;/strong&gt;
-   现代 Motional Robotaxi 服务正式进入完全无人驾驶阶段，报道给出乘客实际叫车流程说明。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE5qWG1IRGx4aG8zb2YtUXg4UU1wbnowYVBSaUU1TE4wcHlLZEhmVFhYYTZLUG1nZm5JODlPUldsWG9zR1gxOTdKNEdUaVM1b0NPcVFrNDNvT090c0ZsWTZnRU12bFBUVFlhdWFYMXd4dko3WmdnM0E?oc=5"&gt;Hyundai Motor Group's Motional Launches Fully Driverless Uber Robotaxi Service in Las Vegas&lt;/a&gt;&lt;/strong&gt;
-   Motional 在拉斯维加斯通过 Uber 平台上线完全无人驾驶 Robotaxi，现代集团与出行平台的合作模式进一步落地。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVBtcHhfVU5CM0dieWhVNU1nZ0IzR0I5NmFZNDVYcWhoNDVjU2ZsWmZ2OU5MaXF6YTFRVEV1WEM3QW5IX29ocjB0SkJZdndZWm9JeWM4cDFkWVp1b3UteC12XzZ6TU02N3Rta1lKWGRSLWVuOUlLQjJCNExVblV4S0gzdUlDelFFa3owS3BCRDZZSThJVlR0QW53cV8?oc=5"&gt;Texas Ventures Acquisition III (TVA): T2 signs technology partnership with PlusAI for Level 4 trucks&lt;/a&gt;&lt;/strong&gt;
-   T2 与 PlusAI 签署 L4 卡车技术合作，干线物流自动驾驶的商业化联盟再添一例。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOZjIza192UmJab3lpWUxCZElnQVBidklvN2RDV045S19hTk1ZMlhSQ1FKTmFpZ1pzb2d0YjI0d2JZR2lZWlZ2R29ZWnF2REd4dVN2M2Z5UE1ZcXJOajR2LUIxQnBucVpwakFtYU5zdFV6S0lFQmswQU1CS3V2Szd1VWdKblBrM1V4eVB5dDQ3VEVjenl2cnJGZTMzQUpDNGFGX3JZckVTLTdrZkVaVnl5dTk2ZTdWbDNCVFhaTHZrV3FzU0dyUVVYcW93?oc=5"&gt;T2 will use its own driving data to test self-driving software for Japan's roads, Texas Ventures III (TVA) says.&lt;/a&gt;&lt;/strong&gt;
-   T2 将基于自有驾驶数据测试面向日本道路的自动驾驶软件，凸显区域化数据对算法泛化的关键作用。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.autonomousvehicleinternational.com/news/robotaxis/zoox-expands-robotaxi-service-in-san-francisco.html"&gt;Zoox expands robotaxi service in San Francisco&lt;/a&gt;&lt;/strong&gt;
-    Zoox 在旧金山 7×7 区域内新增 Parkmerced、Bayview、Sunset、Richmond、Presidio 等多个社区，服务覆盖接近全城。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://electrek.co/2026/12/02/motional-driverless-robotaxi-uber-las-vegas/"&gt;Hyundai's Motional robotaxis go driverless on Uber in Vegas as Waymo goes solo&lt;/a&gt;&lt;/strong&gt;
-    Motional 在拉斯维加斯 Uber 平台移除安全员，与现代 Ioniq 5 车队形成完全无人驾驶服务，与 Waymo 自营路线形成对照。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://spectrum.ieee.org/mercedes-self-driving"&gt;Mercedes Takes on Tesla's Full Self-Driving&lt;/a&gt;&lt;/strong&gt;
-    IEEE Spectrum 分析奔驰挑战特斯拉 FSD 的差异化策略：以更高的人类安全冗余与监管合规为切入点，而非单纯追求能力上限。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;🦾 机器人与具身智能&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;人形机器人成为今日主线：三星、小鹏密集释放量产信号，同时行业分化（Enchanted Tools 清算）与训练路线之争（模仿人类 vs 自主学习）并存。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;📰 新闻资讯&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVc5RFN0RFpCR2FHa3hWQ3lJcUh4WFpUWWpUSWIxWG8ydFhWUmtOM041QjZEWUx5VWJ0UnZQWGlhaGlyTUxOZlR0UFVqbk80Z0dTOE1SbGdnMmM0UnBFQVNNcXJXU2UtSTlwZS1sRVJ6WlBMZ1VfTGhPd3J2SlA3NTl6SmlkdmRURTVjak1jTExES1R6cG5zOHhjeHB4alJhYkE?oc=5"&gt;Samsung Teases Humanoid Robot, Vows AI Innovation to Expand Life's Possibilities&lt;/a&gt;&lt;/strong&gt;
-   三星预告人形机器人产品并强调 AI 创新战略，消费电子巨头正式加入人形机器人竞争。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQdVhOUGNTZlJMS3lfaVUxQ2VZaE82R2Z0WmlhcDhhV3NXbDljUE5rNExZZ1Y2OWN3Y0F1MjdlbHFPdmc3TVBubUJsWmlqZmI0U3drd1pRSWJuZGdYcVp4c1lJci1tS01FekhLMkc0ODZERkRDYllaclUzSzJkNFF5WmVwRzhhMWdKVVExVnJmQlh0YkZBbVhGelZpYTRUaFJ3OVFUWmhnU1RCNGtHTlZ2d3FB?oc=5"&gt;TPC Robotics Builds the Foundation for AI-Based Autonomous Manufacturing&lt;/a&gt;&lt;/strong&gt;
-    TPC Robotics 构建面向 AI 自主制造的基础设施，将机器人能力嵌入产线级自动化体系。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxNd1dxRVltZ2ktN0NLUU96MXFqNmplZXc1Q2lfc1dJUUNBdjdxNHNmNktfWFhGOVViZ3pwV193NWlKUnVwcnRYM1lBUjhVR1BIM2JBRGZDT0g5SlFlRjFkN2IxajZwWk1GdGZaNG43RFVpTWJyYTBOaDRucUhGQmRwcg?oc=5"&gt;Why people in an experiment followed flawed robots into mortal danger&lt;/a&gt;&lt;/strong&gt;
-    实验显示人类会盲从有缺陷的机器人进入危险情境，为机器人伦理与人机信任设计敲响警钟。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/"&gt;SafeWorld collaborates with NVIDIA to further safety testing for robotics&lt;/a&gt;&lt;/strong&gt;
-    SafeWorld 与 NVIDIA 合作，通过安全测试工作流与基准为新一波智能体机器人建立更完善的安全策略。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxQMTBDZTRvMEpMbXNXNjJ0bkZic3ZQSWtWUGE5YW1NLWREWkxtdEdaSGE2UjJ4NUlGSEcxWFlTUld4SGg3UnZYaXp2TU5Cd3ZPODB2My1wYlAtcTZCTUtMZUFnWUQ0aDRwM2VsaGhVcXZDNFlYTkctYlllamdZVFc5NmNBWDY0UGdBZEZma2xMeXdyZFAyem5oZ3FWUlpUV1JxTmV1ckVybFdHblhtbGhfNXNnUFRweUxoVFRNUkdSZHVjSk83VEZB?oc=5"&gt;Chinese Robot Firm Robotera Sees Logistics Hubs Driving Mass Humanoid Rollout&lt;/a&gt;&lt;/strong&gt;
-    中国机器人公司 Robotera 认为物流枢纽将成为人形机器人规模化落地的首个场景，为量产提供确定性需求。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOZVNfVF9DMjNjQmZZdUduYUNUSEhINHBhWGNUVlRlQU5UMzBKaEFvQ3ZjM1c2M0diU1Ewc3ZJRGxMcmRId0Rlc2lDTDJNclZ2b2NvRGY1R05pVUs0NWhnUzBaU0x1alJYd1kyNVVibENYZjkwLWEyUVdMQ0llQWhqNDk3NXI3T3RfWWNhTDdMQ1QtYnUyOXN4RS1wRjI0TVdxWUVEWE9hUWduSmFmUThVQUFYR1Q?oc=5"&gt;What happens when a humanoid robot enrolls in a doctoral class?&lt;/a&gt;&lt;/strong&gt;
-    科罗拉多大学斯普林斯分校记录人形机器人进入博士课堂的实践，探索机器人在高等教育场景中的角色。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMijgJBVV95cUxOQjBmMDZsQzhmX2dBaEpWc1JHbGZ2cTF3WWFUX3VYTTR1c19hZWRsbGF3QWMwUHpaUk8tb3ZtNXVjSEx6QlRfaWxNQzEwajBKaXoyRDFvQ1VXVjAxYkJRN0EzdFkxLXNxcV8xWHZUR0NCdG9HdlUydkdSLUFMTm96XzlWaVBTOGhwUGwzT2NxUkEyOTNiM1F5RDFZYXpDcE9pS1NwdU1xQlZiRjZ0U1Aza3FzVmFKbVpSeUJRZ2c2SUgwRG4xMERReWFkYS16VC1XanIzQU9Tb1Zuc2dxQi1feVFZeVkyX1AtaVVNbWlPOEF0dnRPT3NRU1ZKdmt1bDJQcTU5dGs0WkgtN0JhY3fSAZYCQVVfeXFMTVRMYVByOWV2NmxUN3dmRzNBLXVwSDFnWnlXeWh6ZHVJdHRpdEhQTW85TUlGNzZoMjRNUXlmV2NGYnpFSDcyT0VET244YjA3MHFrZ195c1pDdk5TSXk5NGZRZWloNHJpeFFLZGFiZlpibWcwcUJ0Vk8tWm9mQXltUXhVUGM3VUx2MWlRdnNqXzl3UWFtcWM3by02SGZ3Um1kUEdRdTBvVjZjWnhsekN6ZUpjbXRsRTd0bUd5N243OFYzblMxN1VQUWZEVzlUQUNoSVRwZXJIUS1ldG5ZNkVyY3NkQzlGZmJxNV81VE1MX1JqWmlmQkZ6aXhqeHlDNDUycU1ON2UzaC1NUzh4Y1lCQWZDTUhyOXc?oc=5"&gt;Rice University researchers develop a form of artificial skin that could advance robotics, smart watches&lt;/a&gt;&lt;/strong&gt;
-    莱斯大学研发可用于机器人与智能手表的人工皮肤，为触觉感知与可穿戴设备提供新材料路径。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQeGY1eDNWWk8tZ2g1enJvTVhvXzdUN1JvRmljMzZpLWdxeVhzUWpSQVljZkNfRGM4bDdFc1VySUduUE5DblYybUpuYWR3RE53RTN0U1EwNGxZNGJFOEI0a0pBZ2RUT0ZIeF8ySmFqclFrekFrbHlHX2daUkZIRS0xUXdLZ3BFVUxaT29IdjF0RW43QkM5cmNUN1kzaEZCZkZjNWxj?oc=5"&gt;Samsung's humanoid robot doesn't need humans to change batteries, it can do that itself&lt;/a&gt;&lt;/strong&gt;
-    三星人形机器人可自主更换电池，无需人工介入，自主续航能力成为人形机器人实用化的关键指标。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE9DV3VsVG5HYmJzS2lRUXN5WlE0OWdBUXRGVVlPNEpSa2lXN1BhcVUzYTdZLWZXU1hoMXZudU1BMzBheWk4WlRMQUtqUnlNd19nOHpjSER6M3BnYVpKMkxvUTFZTlk2blRHOHRhYlpGNW13TmRnSUZPZA?oc=5"&gt;Xpeng unveiled a humanoid robot and plans to mass-produce and sell it in 2027&lt;/a&gt;&lt;/strong&gt;
-    小鹏发布人形机器人并计划 2027 年量产销售，车企跨界人形机器人成为明确趋势。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/"&gt;Enchanted Tools enters liquidation, seeks buyer&lt;/a&gt;&lt;/strong&gt;
-    法国机器人公司 Enchanted Tools 因融资未落地进入清算程序，运营至 12 月中旬并公开征集收购方，行业分化加剧。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxOZE0zSGhtNmRVTW5LOVJ5RkREa3NKRnhmYkhtQnpSeDVJa0laa29Ca1FZNDRZdzNmdjVKUVNJWUxWSjVwekF6b001Q2ZFS3ZCSHZ3VjYzNWJ6VGVObHhEb3dUMnBGb2wzS2lxb3BuaXdicTlMekFETWxtWG1nLTRza0YwWQ?oc=5"&gt;China's robotics sector is split on how to best train machines: Make them copy humans, or have them learn on their own&lt;/a&gt;&lt;/strong&gt;
-    中国机器人行业在"模仿人类示教"与"自主学习"两条训练路线间存在明显分歧，反映数据范式尚未收敛。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQMzZLWVJZUlhNSEFwVDZHMGJJUXhxS3h6RE9ZOW1IN2s4dVMtc0padFNvU09uVnBRaFJoQ01NV2cwUlVvZTFXSjBlbEZPeTdrcFk0dGxTLU5Va2tQdlNrX0p0Zlp2Z1UtRHRHQ0NyQTZHaElZRy1sc1psQmZLZ3pvX01DOWNTUFdNQUtnNzU5SWxFdHFhaHF2RmY3aURDczhMeGdaNDBVMDliWDRleHljUGhPcFc?oc=5"&gt;Pilatus Tests Humanoid Robot for Inspection Tasks&lt;/a&gt;&lt;/strong&gt;
-    皮拉图斯测试人形机器人执行航空器巡检任务，工业检测成为人形机器人较早落地的垂直场景。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/"&gt;RealSense left one big company. Why is it joining another?&lt;/a&gt;&lt;/strong&gt;
-    从 Intel 分拆不到 17 个月的 RealSense 以 5 亿美元并入 Cognex，放弃 2028 年 IPO 计划，机器人视觉供应链格局生变。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;&lt;strong&gt;🧠 算法技术方案&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html"&gt;75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩&lt;/a&gt;&lt;/strong&gt;
-    千诀 PoliAct 以 75.7% 登顶长程任务榜单 LADDER-Lite，以 robot use agent 路线跑通具身智能"第三条路"。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;🔥 开源项目&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;今日 GitHub Trending 由 Claude Code 技能生态与智能体工具链主导，前十仓库单日涨幅均超 460 stars。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/elementalsouls/Claude-BugHunter"&gt;elementalsouls/Claude-BugHunter&lt;/a&gt;&lt;/strong&gt;
-   面向漏洞挖掘与外部红队工作的 Claude Code 技能包，含 85 个技能、16 个斜杠命令与 681 条已披露报告模式，单日 +1595 stars 登顶。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/obra/superpowers"&gt;obra/superpowers&lt;/a&gt;&lt;/strong&gt;
-   一套可落地的智能体技能框架与软件开发方法论，因直接回应"如何组织 agent 工作流"的刚需而单日 +973 stars。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/firecrawl/firecrawl"&gt;firecrawl/firecrawl&lt;/a&gt;&lt;/strong&gt;
-   为智能体提供网页与知识库接入的"知识基础设施"，是 agent 联网取数的常用底座，单日 +839 stars。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/cathrynlavery/diagram-design"&gt;cathrynlavery/diagram-design&lt;/a&gt;&lt;/strong&gt;
-   面向 Claude Code、Codex、Copilot、Cursor 等工具的编辑级图表设计技能，支持 54 种图表类型并输出自包含 HTML+SVG，单日 +809 stars。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/zhouxiaoka/autoclip"&gt;zhouxiaoka/autoclip&lt;/a&gt;&lt;/strong&gt;
-   开源版 OpusClip 替代品，本地优先的 AI 长视频自动切片工具并附带 MCP server，零订阅模式单日 +790 stars。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/XiaoYouChR/Ghost-Downloader-3"&gt;XiaoYouChR/Ghost-Downloader-3&lt;/a&gt;&lt;/strong&gt;
-   号称"下载器的集大成者"的多协议下载工具，因实用性与易用性单日 +771 stars。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/mvanhorn/last30days-skill"&gt;mvanhorn/last30days-skill&lt;/a&gt;&lt;/strong&gt;
-   智能体社交搜索技能，可跨 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15+ 来源调研任意话题，单日 +693 stars。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/HKUDS/CLI-Anything"&gt;HKUDS/CLI-Anything&lt;/a&gt;&lt;/strong&gt;
-   港大数据智能实验室提出"让所有软件原生支持智能体"的 CLI-Hub 方案，单日 +577 stars。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/jingyaogong/minimind"&gt;jingyaogong/minimind&lt;/a&gt;&lt;/strong&gt;
-   两小时从零训练 64M 小模型的完整教程与代码，因极低门槛的大模型入门体验单日 +557 stars。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/toeverything/AFFiNE"&gt;toeverything/AFFiNE&lt;/a&gt;&lt;/strong&gt;
-    隐私优先的开源知识库，融合文档、白板与规划能力对标 Notion 与 Miro，单日 +463 stars。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;📄 论文速递&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;今日 arXiv cs.RO 新论文集中在 VLA 适配、触觉感知、世界模型规划与人形全身控制四个方向。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.00125"&gt;SwapBot In The Wild：基于传感器化工具末端执行器的复杂机器人操作学习&lt;/a&gt;&lt;/strong&gt;
-   提出以工具为中心的传感器化末端执行器方案，让机器人通过工具交互学习烹饪、装配、手术等复杂真实任务。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.00146"&gt;ARISE：带动作预览与空间编辑的增强现实干预用于机器人策略适配&lt;/a&gt;&lt;/strong&gt;
-   针对模仿学习部署时的协变量偏移问题，用 AR 界面提供动作预览与空间编辑，实现高效的人类在线策略纠正。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.00188"&gt;面向耦合负载人形移动作业的自适应全身控制&lt;/a&gt;&lt;/strong&gt;
-   研究人形机器人在推拉搬运耦合负载时的全身控制，面向灾区、偏远设施与太空栖息地等真实作业场景。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.00389"&gt;iCub-LeRobot：面向可扩展 VLA 数据集生成的 VR 遥操作框架&lt;/a&gt;&lt;/strong&gt;
-   构建基于 VR 遥操作的 iCub 数据采集框架，为多模态 VLA 模型提供可规模化的人形机器人示教数据。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.00432"&gt;基于触觉的机器人物体操作：从接触感知、感觉运动学习到具身触觉智能&lt;/a&gt;&lt;/strong&gt;
-   系统综述触觉在非结构化环境操作中的作用，串联接触感知、感觉运动学习与具身触觉智能三个层次。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.00517"&gt;AdjointMimic：面向可泛化肌肉骨骼运动模仿的混合物理-神经伴随方法&lt;/a&gt;&lt;/strong&gt;
-   针对肌肉远多于关节的高维欠定控制难题，提出混合物理与神经伴随方法提升肌肉骨骼运动模仿效率。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.00519"&gt;MIKU：通过检索增强流引导实现 VLA 模型免训练适配&lt;/a&gt;&lt;/strong&gt;
-   在流匹配框架下用检索增强的流引导对 VLA 策略做免训练在线纠偏，缓解场景轻微变化导致的失效。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.00532"&gt;Plan2Pose：长时程符号规划的前瞻式向下细化&lt;/a&gt;&lt;/strong&gt;
-   在任务与运动规划中以前瞻方式将符号计划向下细化为连续位姿，提升长时程任务的规划可行性。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.00551"&gt;看似合理不等于可执行：文本到动作度量在仿真人形机器人上的缺失&lt;/a&gt;&lt;/strong&gt;
-   指出脚滑、穿地、悬浮等运动学指标无法保证人形机器人可执行性，揭示文本到动作生成评测的关键盲区。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.00607"&gt;野外感知式全身移动作业&lt;/a&gt;&lt;/strong&gt;
-   让腿式操作机器人突破平地与静态任务限制，在非结构化野外环境中实现感知驱动的全身移动操作。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.00636"&gt;通过触觉实现物理 AI：从具身感知与学习到机器人操作的基础模型与世界模型&lt;/a&gt;&lt;/strong&gt;
-   以交互为中心综述触觉驱动的物理 AI，梳理从具身感知学习到触觉基础模型与世界模型的发展路径。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.00695"&gt;同目标、错计划：针对世界模型规划的图-目标攻击&lt;/a&gt;&lt;/strong&gt;
-   揭示视觉世界模型规划器可被对抗性目标图像误导而拒绝可达计划，暴露世界模型规划的安全脆弱性。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.00711"&gt;ReKAP：预训练世界模型的残差 Koopman 自适应&lt;/a&gt;&lt;/strong&gt;
-   用残差 Koopman 方法对预训练世界模型做轻量自适应，应对策略变化、新地形与未知负载导致的模型失准。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.00725"&gt;PuzzleMixEscape：让多模态大模型探索、思考与行动&lt;/a&gt;&lt;/strong&gt;
-   面向 MLLM 进入具身智能体的需求，构建需要探索、推理与行动协同的任务环境以评测并提升其闭环能力。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.00757"&gt;FLINT：面向非凸轨迹优化的有限时间热流积分&lt;/a&gt;&lt;/strong&gt;
-   提出有限时间热流积分方法，在碰撞、接触与输入约束下高效求解高动态机器人轨迹优化问题。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;</description>
-    </item>
-    <lastBuildDate>Fri, 01 Jan 2027 09:58:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:23:00 GMT</lastBuildDate>
   </channel>
 </rss>
